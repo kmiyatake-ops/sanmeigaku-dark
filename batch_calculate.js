@@ -9,110 +9,17 @@
 
 const fs = require("fs");
 const path = require("path");
-const vm = require("vm");
+const { loadApp } = require("./sandbox_env");
 
-// === app.js と kanji-data.js をサンドボックスで実行 ===
-const appJsPath = path.join(__dirname, "app.js");
-const kanjiDataPath = path.join(__dirname, "kanji-data.js");
-const appJsCode = fs.readFileSync(appJsPath, "utf-8");
-const kanjiDataCode = fs.readFileSync(kanjiDataPath, "utf-8");
-
-// ブラウザ環境のモック
-const mockElement = {
-  querySelector: () => null,
-  querySelectorAll: () => [],
-  addEventListener: () => {},
-  classList: { add: () => {}, remove: () => {}, contains: () => false },
-  setAttribute: () => {},
-  appendChild: () => {},
-  insertAdjacentHTML: () => {},
-};
-const mockDocument = {
-  querySelector: () => mockElement,
-  querySelectorAll: () => [],
-  getElementById: () => mockElement,
-  createElement: () => mockElement,
-  addEventListener: () => {},
-  body: { classList: { add: () => {}, remove: () => {}, contains: () => false } },
-};
-const mockWindow = {
-  addEventListener: () => {},
-  localStorage: { getItem: () => null, setItem: () => {} },
-};
-
-const sandbox = {
-  document: mockDocument,
-  window: mockWindow,
-  console: console,
-  Date: Date,
-  Math: Math,
-  parseInt: parseInt,
-  parseFloat: parseFloat,
-  isNaN: isNaN,
-  Infinity: Infinity,
-  JSON: JSON,
-  Set: Set,
-  Map: Map,
-  Object: Object,
-  Array: Array,
-  String: String,
-  Number: Number,
-  Boolean: Boolean,
-  RegExp: RegExp,
-  Error: Error,
-};
-
-vm.createContext(sandbox);
-
-// kanji-data.js を先に実行（app.js が依存するため）
-vm.runInContext(kanjiDataCode, sandbox);
-vm.runInContext(appJsCode, sandbox);
-
-// const宣言はsandboxに自動的に公開されないため、明示的に公開する
-const exposeCode = `
-  globalThis.__exports = {
-    stems, branches, elements, yinYang, branchElements, mod,
-    setsuiriDays, starNames,
-    getYearPillar, getMonthPillar, getDayPillar, pillarFromIndex,
-    countElements, getBalanceType, getDaysSinceSetsuiri, getZoukan,
-    getMainStar, getEnergyStar, getTenchusatsu, getTaiun,
-    analyzeTopology, analyzeBranchTopology, analyzeHealthRisk,
-    analyzeFateTenchusatsu, getGuardianElements, analyzeYearlyFortune,
-    getYearPillarForYear, isTenchusatsuYear, analyzeSeimei
-  };
-`;
-vm.runInContext(exposeCode, sandbox);
-const exp = sandbox.__exports;
-
-// === 計算関数をサンドボックスから取得 ===
-const f = {
-  getYearPillar: exp.getYearPillar,
-  getMonthPillar: exp.getMonthPillar,
-  getDayPillar: exp.getDayPillar,
-  countElements: exp.countElements,
-  getBalanceType: exp.getBalanceType,
-  getDaysSinceSetsuiri: exp.getDaysSinceSetsuiri,
-  getZoukan: exp.getZoukan,
-  getMainStar: exp.getMainStar,
-  getEnergyStar: exp.getEnergyStar,
-  getTenchusatsu: exp.getTenchusatsu,
-  getTaiun: exp.getTaiun,
-  analyzeTopology: exp.analyzeTopology,
-  analyzeBranchTopology: exp.analyzeBranchTopology,
-  analyzeHealthRisk: exp.analyzeHealthRisk,
-  analyzeFateTenchusatsu: exp.analyzeFateTenchusatsu,
-  getGuardianElements: exp.getGuardianElements,
-  analyzeYearlyFortune: exp.analyzeYearlyFortune,
-  getYearPillarForYear: exp.getYearPillarForYear,
-  isTenchusatsuYear: exp.isTenchusatsuYear,
-  analyzeSeimei: exp.analyzeSeimei,
-  stems: exp.stems,
-  branches: exp.branches,
-  elements: exp.elements,
-  yinYang: exp.yinYang,
-  branchElements: exp.branchElements,
-  mod: exp.mod,
-};
+// === 分割されたアプリJSを共有サンドボックスで実行 ===
+const f = loadApp(
+  "stems", "branches", "elements", "yinYang", "branchElements", "mod",
+  "getYearPillar", "getMonthPillar", "getDayPillar", "pillarFromIndex",
+  "countElements", "getBalanceType", "getDaysSinceSetsuiri", "getZoukan",
+  "getMainStar", "getEnergyStar", "getTenchusatsu", "getTaiun",
+  "analyzeTopology", "analyzeBranchTopology", "analyzeHealthRisk",
+  "analyzeFateTenchusatsu", "getGuardianElements", "analyzeYearlyFortune",
+  "getYearPillarForYear", "isTenchusatsuYear", "analyzeSeimei");
 
 // === 芸能人データ読み込み ===
 const dataPath = path.join(__dirname, "expanded_dataset_combined.json");

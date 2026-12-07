@@ -1,26 +1,8 @@
 // 新スコア関数の検証: app.jsをvmでロードし、166名データでAUCを計測
 const fs = require("fs");
 const path = require("path");
-const vm = require("vm");
-
-const appJsCode = fs.readFileSync(path.join(__dirname, "app.js"), "utf-8");
-const kanjiDataCode = fs.readFileSync(path.join(__dirname, "kanji-data.js"), "utf-8");
-
-const mockEl = {
-  querySelector: () => null, querySelectorAll: () => [],
-  addEventListener: () => {}, classList: { add: () => {}, remove: () => {}, contains: () => false },
-  setAttribute: () => {}, appendChild: () => {}, insertAdjacentHTML: () => {},
-};
-const sandbox = {
-  document: { querySelector: () => mockEl, querySelectorAll: () => [], getElementById: () => mockEl, createElement: () => mockEl, addEventListener: () => {}, body: { classList: { add: () => {}, remove: () => {}, contains: () => false } } },
-  window: { addEventListener: () => {}, localStorage: { getItem: () => null, setItem: () => {} } },
-  console, Date, Math, parseInt, parseFloat, isNaN, Infinity, JSON, Set, Map, Object, Array, String, Number, Boolean, RegExp, Error,
-};
-vm.createContext(sandbox);
-vm.runInContext(kanjiDataCode, sandbox);
-vm.runInContext(appJsCode, sandbox);
-vm.runInContext("globalThis.__e = { getAffairRiskScore, getMarriageScore };", sandbox);
-const { getAffairRiskScore, getMarriageScore } = sandbox.__e;
+const { loadApp } = require("./sandbox_env");
+const { getAffairRiskScore, getMarriageScore } = loadApp("getAffairRiskScore", "getMarriageScore");
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, "celebrity_marriage_sanmeigaku.json"), "utf-8"));
 

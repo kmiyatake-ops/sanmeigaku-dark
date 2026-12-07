@@ -5,106 +5,19 @@
 
 const fs = require("fs");
 const path = require("path");
-const vm = require("vm");
+const { loadApp } = require("./sandbox_env");
 
-// === app.js と kanji-data.js をサンドボックスで実行 ===
-const appJsPath = path.join(__dirname, "app.js");
-const kanjiDataPath = path.join(__dirname, "kanji-data.js");
-const appJsCode = fs.readFileSync(appJsPath, "utf-8");
-const kanjiDataCode = fs.readFileSync(kanjiDataPath, "utf-8");
-
-const mockElement = {
-  querySelector: () => null,
-  querySelectorAll: () => [],
-  addEventListener: () => {},
-  classList: { add: () => {}, remove: () => {}, contains: () => false },
-  setAttribute: () => {},
-  appendChild: () => {},
-  insertAdjacentHTML: () => {},
-};
-const mockDocument = {
-  querySelector: () => mockElement,
-  querySelectorAll: () => [],
-  getElementById: () => mockElement,
-  createElement: () => mockElement,
-  addEventListener: () => {},
-  body: { classList: { add: () => {}, remove: () => {}, contains: () => false } },
-};
-const mockWindow = {
-  addEventListener: () => {},
-  localStorage: { getItem: () => null, setItem: () => {} },
-};
-
-const sandbox = {
-  document: mockDocument,
-  window: mockWindow,
-  console: console,
-  Date: Date,
-  Math: Math,
-  parseInt: parseInt,
-  parseFloat: parseFloat,
-  isNaN: isNaN,
-  Infinity: Infinity,
-  JSON: JSON,
-  Set: Set,
-  Map: Map,
-  Object: Object,
-  Array: Array,
-  String: String,
-  Number: Number,
-  Boolean: Boolean,
-  RegExp: RegExp,
-  Error: Error,
-};
-
-vm.createContext(sandbox);
-vm.runInContext(kanjiDataCode, sandbox);
-vm.runInContext(appJsCode, sandbox);
-
-const exposeCode = `
-  globalThis.__exports = {
-    stems, branches, elements, yinYang, branchElements, mod,
-    setsuiriDays, starNames,
-    getYearPillar, getMonthPillar, getDayPillar, pillarFromIndex,
-    countElements, getBalanceType, getDaysSinceSetsuiri, getZoukan,
-    getMainStar, getEnergyStar, getTenchusatsu, getTaiun,
-    analyzeTopology, analyzeBranchTopology, analyzeHealthRisk,
-    analyzeFateTenchusatsu, getGuardianElements, analyzeYearlyFortune,
-    getYearPillarForYear, isTenchusatsuYear, analyzeSeimei,
-    getAffairRiskScore, getMarriageScore, yinYangPairStar,
-    getAbnormalZodiac, abnormalTopThree
-  };
-`;
-vm.runInContext(exposeCode, sandbox);
-const exp = sandbox.__exports;
-
-const f = {
-  getYearPillar: exp.getYearPillar,
-  getMonthPillar: exp.getMonthPillar,
-  getDayPillar: exp.getDayPillar,
-  countElements: exp.countElements,
-  getBalanceType: exp.getBalanceType,
-  getDaysSinceSetsuiri: exp.getDaysSinceSetsuiri,
-  getZoukan: exp.getZoukan,
-  getMainStar: exp.getMainStar,
-  getEnergyStar: exp.getEnergyStar,
-  getTenchusatsu: exp.getTenchusatsu,
-  getTaiun: exp.getTaiun,
-  analyzeTopology: exp.analyzeTopology,
-  analyzeFateTenchusatsu: exp.analyzeFateTenchusatsu,
-  getGuardianElements: exp.getGuardianElements,
-  getAffairRiskScore: exp.getAffairRiskScore,
-  getMarriageScore: exp.getMarriageScore,
-  yinYangPairStar: exp.yinYangPairStar,
-  getAbnormalZodiac: exp.getAbnormalZodiac,
-  abnormalTopThree: exp.abnormalTopThree,
-  stems: exp.stems,
-  branches: exp.branches,
-  elements: exp.elements,
-  yinYang: exp.yinYang,
-  branchElements: exp.branchElements,
-  mod: exp.mod,
-};
+const f = loadApp(
+  "stems", "branches", "elements", "yinYang", "branchElements", "mod",
+  "setsuiriDays", "starNames",
+  "getYearPillar", "getMonthPillar", "getDayPillar", "pillarFromIndex",
+  "countElements", "getBalanceType", "getDaysSinceSetsuiri", "getZoukan",
+  "getMainStar", "getEnergyStar", "getTenchusatsu", "getTaiun",
+  "analyzeTopology", "analyzeBranchTopology", "analyzeHealthRisk",
+  "analyzeFateTenchusatsu", "getGuardianElements", "analyzeYearlyFortune",
+  "getYearPillarForYear", "isTenchusatsuYear", "analyzeSeimei",
+  "getAffairRiskScore", "getMarriageScore", "yinYangPairStar",
+  "getAbnormalZodiac", "abnormalTopThree");
 
 // === データ読み込み ===
 const dataPath = path.join(__dirname, "marriage_dataset.json");

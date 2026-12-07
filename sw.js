@@ -1,10 +1,16 @@
-const CACHE_NAME = "uranai-m-v20261007d";
+const CACHE_NAME = "uranai-m-v20261206a";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
-  "./app.js",
   "./kanji-data.js",
+  "./sanmeigaku-data.js",
+  "./sanmeigaku-analysis.js",
+  "./fortune-analysis.js",
+  "./fortune-extra.js",
+  "./fortune-texts.js",
+  "./compat.js",
+  "./app.js",
   "./qrcode.min.js",
   "./icon.svg",
   "./manifest.json"

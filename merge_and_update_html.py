@@ -93,9 +93,8 @@ new_html = new_html.replace(
     f"{len(merged)}名の芸能人データに対して算命学計算を実行し、結果をJSONとして出力します。"
 )
 
-# キャッシュバスティング更新
-new_html = re.sub(r'kanji-data\.js\?v=\w+', 'kanji-data.js?v=20260721d', new_html)
-new_html = re.sub(r'app\.js\?v=\w+', 'app.js?v=20260721d', new_html)
+# キャッシュバスティング更新（分割JSファイル全てに適用）
+new_html = re.sub(r'(src="\./[\w-]+\.js)\?v=\w+', r'\1?v=20261206a', new_html)
 
 # 6. ファイルに保存
 with open(HTML_FILE, "w", encoding="utf-8") as f:

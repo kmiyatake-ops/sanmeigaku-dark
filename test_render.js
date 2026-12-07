@@ -1,8 +1,8 @@
 const vm = require('vm');
 const fs = require('fs');
+const { ALL_FILES } = require('./sandbox_env');
 
-const kanjiCode = fs.readFileSync('./kanji-data.js', 'utf8');
-const appCode = fs.readFileSync('./app.js', 'utf8');
+const appCode = ALL_FILES.map((f) => fs.readFileSync('./' + f, 'utf8')).join('\n');
 
 const mockElement = {
   value: '1990',
@@ -40,7 +40,9 @@ const ctx = {
     createElement: () => mockElement,
     getElementById: () => mockElement,
   },
-  window: { innerWidth: 1024, scrollTo: () => {} },
+  window: { innerWidth: 1024, scrollTo: () => {}, addEventListener: () => {} },
+  navigator: {},
+  location: { protocol: 'file:' },
   alert: (m) => console.log('ALERT: ' + m),
   Date,
   Math,
@@ -61,14 +63,6 @@ const ctx = {
   localStorage: { getItem: () => null, setItem: () => {}, removeItem: () => {} },
   QRCode: { toCanvas: () => {} },
 };
-
-try {
-  vm.runInNewContext(kanjiCode, ctx);
-  console.log('kanji-data.js loaded OK');
-} catch(e) {
-  console.log('kanji-data.js ERROR: ' + e.message);
-  console.log(e.stack);
-}
 
 try {
   vm.runInNewContext(appCode, ctx);
