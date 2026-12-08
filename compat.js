@@ -723,6 +723,7 @@ function showCompatResult(a, b) {
       <div class="reading mt-18">
         <article><h4>厳しい一言</h4><div>${(() => { const s = c.score; if (s >= 80) return `総合${s}点。数値上は良い相性だが、合うことの罠を忘れるな。『合う』ことに甘えて成長を止めると、良い関係ほど停滞しやすい。合うからこそ手抜きをせず、関係を磨き続けられるかが問われる。`; if (s >= 60) return `総合${s}点。悪くはないが、良いとも言い切れない。『まあまあ』で済ませ続けると、不満が静かに蓄積する。5年後に『いつの間にか気持ちが冷めていた』というパターンに入らないよう、今のうちから向き合うべき課題がある。`; if (s >= 40) return `総合${s}点。正直、厳しい。恋愛の最初の勢いで乗り切れても、日常に入るとズレが露骨になる。『愛があればなんとかなる』という根性論で突っ走ると、両者とも負担が大きくなる。冷静に現実を見るべき。`; return `総合${s}点。厳しい評価だが、数値は嘘をつかない。この関係を維持するには、通常以上の覚悟と労力が必要。『頑張れば変われる』という幻想を捨て、現実を受け入れるか、早めに見切りをつけるかの二択。引き延ばすほど負担が大きくなる。`; })()}</div></article>
         <article><h4>相性の本質</h4><div>${compatTexts[c.relation][severity]}</div></article>
+        <article><h4>データからの正直な話</h4><div>芸能人夫婦229組の統計では、相性スコアと離婚の有無にほぼ差がなかった（離婚ペア平均76点・継続ペア平均74点）。つまりこのスコアは「別れるかどうか」を決めるものではなく、二人が『どうぶつかり、どう補い合うか』の傾向を示すもの。高得点でも放置すれば冷め、低得点でも向き合い続ければ続く。結果を決めるのは数値ではなく日々の行動だ。</div></article>
         <article><h4>${a.name}から見た${b.name}</h4><div>${starRelationTexts[c.starAtoB]?.[severity] || starRelationTexts[c.starAtoB]?.moderate || pickByBalance(starTexts[c.starAtoB], "moderate")}</div>
         <div class="note-text-sm mt-4">主星「${c.starAtoB}」が表す${b.name}の存在感</div></article>
         <article><h4>${b.name}から見た${a.name}</h4><div>${starRelationTexts[c.starBtoA]?.[severity] || starRelationTexts[c.starBtoA]?.moderate || pickByBalance(starTexts[c.starBtoA], "moderate")}</div>

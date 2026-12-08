@@ -1,0 +1,2063 @@
+[
+ {
+  "a": "阿知波信介",
+  "a_birth": "1940-03-21",
+  "a_gender": "male",
+  "b": "多岐川裕美",
+  "b_birth": "1951-02-16",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "上島竜兵",
+  "a_birth": "1961-01-20",
+  "a_gender": "male",
+  "b": "広川ひかる",
+  "b_birth": "1970-10-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "加藤和彦",
+  "a_birth": "1947-03-21",
+  "a_gender": "male",
+  "b": "福井ミカ",
+  "b_birth": "1949-04-17",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "神田沙也加",
+  "a_birth": "1986-10-01",
+  "a_gender": "female",
+  "b": "村田充",
+  "b_birth": "1977-08-18",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "窪寺昭",
+  "a_birth": "1977-01-20",
+  "a_gender": "male",
+  "b": "大森裕子",
+  "b_birth": "1976-10-20",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "妹尾松子",
+  "a_birth": "1899-05-26",
+  "a_gender": "female",
+  "b": "南光明",
+  "b_birth": "1895-06-30",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "竹内結子",
+  "a_birth": "1980-04-01",
+  "a_gender": "female",
+  "b": "中村獅童 (2代目)",
+  "b_birth": "1972-09-14",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "田宮二郎",
+  "a_birth": "1935-08-25",
+  "a_gender": "male",
+  "b": "藤由紀子",
+  "b_birth": "1942-12-17",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "TENN",
+  "a_birth": "1978-12-11",
+  "a_gender": "male",
+  "b": "上原多香子",
+  "b_birth": "1983-01-14",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "東出昌大",
+  "a_birth": "1988-02-01",
+  "a_gender": "male",
+  "b": "杏 (女優)",
+  "b_birth": "1986-04-14",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "渡部建",
+  "a_birth": "1972-09-23",
+  "a_gender": "male",
+  "b": "佐々木希",
+  "b_birth": "1988-02-08",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "山本圭壱",
+  "a_birth": "1968-02-23",
+  "a_gender": "male",
+  "b": "西野未姫",
+  "b_birth": "1999-04-04",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "田中みな実",
+  "a_birth": "1986-11-23",
+  "a_gender": "female",
+  "b": "亀梨和也",
+  "b_birth": "1986-02-23",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "松嶋尚美",
+  "a_birth": "1971-12-02",
+  "a_gender": "female",
+  "b": "のイズ",
+  "b_birth": "1969-12-24",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "藤原紀香",
+  "a_birth": "1971-06-28",
+  "a_gender": "female",
+  "b": "陣内智則",
+  "b_birth": "1974-02-22",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "山口もえ",
+  "a_birth": "1977-06-11",
+  "a_gender": "female",
+  "b": "田中裕二 (お笑い芸人)",
+  "b_birth": "1965-01-10",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "奥菜恵",
+  "a_birth": "1979-08-06",
+  "a_gender": "female",
+  "b": "藤田晋",
+  "b_birth": "1973-05-16",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "矢田亜希子",
+  "a_birth": "1978-12-23",
+  "a_gender": "female",
+  "b": "押尾学",
+  "b_birth": "1978-05-06",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "水野美紀",
+  "a_birth": "1974-06-28",
+  "a_gender": "female",
+  "b": "唐橋充",
+  "b_birth": "1977-05-30",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "内田有紀",
+  "a_birth": "1975-11-16",
+  "a_gender": "female",
+  "b": "吉岡秀隆",
+  "b_birth": "1970-08-12",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "菊川怜",
+  "a_birth": "1978-02-28",
+  "a_gender": "female",
+  "b": "穐田誉輝",
+  "b_birth": "1969-04-29",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "中山エミリ",
+  "a_birth": "1978-10-08",
+  "a_gender": "female",
+  "b": "飯沼誠司",
+  "b_birth": "1974-12-18",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "榎本加奈子",
+  "a_birth": "1980-09-29",
+  "a_gender": "female",
+  "b": "佐々木主浩",
+  "b_birth": "1968-02-22",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "中山美穂",
+  "a_birth": "1970-03-01",
+  "a_gender": "female",
+  "b": "辻仁成",
+  "b_birth": "1959-10-04",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "森昌子",
+  "a_birth": "1958-10-13",
+  "a_gender": "female",
+  "b": "森進一",
+  "b_birth": "1947-11-18",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "石田えり",
+  "a_birth": "1960-11-09",
+  "a_gender": "female",
+  "b": "芳野藤丸",
+  "b_birth": "1951-04-21",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "大沢たかお",
+  "a_birth": "1968-03-11",
+  "a_gender": "male",
+  "b": "広瀬香美",
+  "b_birth": "1966-04-12",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "明石家さんま",
+  "a_birth": "1955-07-01",
+  "a_gender": "male",
+  "b": "大竹しのぶ",
+  "b_birth": "1957-07-17",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "石野真子",
+  "a_birth": "1961-01-31",
+  "a_gender": "female",
+  "b": "長渕剛",
+  "b_birth": "1956-09-07",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "榊原郁恵",
+  "a_birth": "1959-05-08",
+  "a_gender": "female",
+  "b": "渡辺徹 (俳優)",
+  "b_birth": "1961-05-12",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "三浦友和",
+  "a_birth": "1952-01-28",
+  "a_gender": "male",
+  "b": "山口百恵",
+  "b_birth": "1959-01-17",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "田原俊彦",
+  "a_birth": "1961-02-28",
+  "a_gender": "male",
+  "b": "向井田彩子",
+  "b_birth": "1971-09-23",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "古手川祐子",
+  "a_birth": "1959-07-16",
+  "a_gender": "female",
+  "b": "田中健 (俳優)",
+  "b_birth": "1951-03-06",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "樹木希林",
+  "a_birth": "1943-01-15",
+  "a_gender": "female",
+  "b": "岸田森",
+  "b_birth": "1939-10-17",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "牧瀬里穂",
+  "a_birth": "1971-12-17",
+  "a_gender": "female",
+  "b": "NIGO",
+  "b_birth": "1970-12-23",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "山瀬まみ",
+  "a_birth": "1969-10-02",
+  "a_gender": "female",
+  "b": "中上雅巳",
+  "b_birth": "1972-02-19",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "城島茂",
+  "a_birth": "1970-11-17",
+  "a_gender": "male",
+  "b": "菊池梨沙",
+  "b_birth": "1995-06-03",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "堂本剛",
+  "a_birth": "1979-04-10",
+  "a_gender": "male",
+  "b": "百田夏菜子",
+  "b_birth": "1994-07-12",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "有吉弘行",
+  "a_birth": "1974-05-31",
+  "a_gender": "male",
+  "b": "夏目三久",
+  "b_birth": "1984-08-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "中田敦彦",
+  "a_birth": "1982-09-27",
+  "a_gender": "male",
+  "b": "福田萌",
+  "b_birth": "1985-06-05",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "小木博明",
+  "a_birth": "1971-08-16",
+  "a_gender": "male",
+  "b": "森山奈歩",
+  "b_birth": "1971-12-05",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "工藤静香",
+  "a_birth": "1970-04-14",
+  "a_gender": "female",
+  "b": "木村拓哉",
+  "b_birth": "1972-11-13",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "優香",
+  "a_birth": "1980-06-27",
+  "a_gender": "female",
+  "b": "青木崇高",
+  "b_birth": "1980-03-14",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "夏目雅子",
+  "a_birth": "1957-12-17",
+  "a_gender": "female",
+  "b": "伊集院静",
+  "b_birth": "1950-02-09",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "松本人志",
+  "a_birth": "1963-09-08",
+  "a_gender": "male",
+  "b": "伊原凛",
+  "b_birth": "1982-10-24",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "浜田雅功",
+  "a_birth": "1963-05-11",
+  "a_gender": "male",
+  "b": "小川菜摘",
+  "b_birth": "1962-12-30",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "岡江久美子",
+  "a_birth": "1956-08-23",
+  "a_gender": "female",
+  "b": "大和田獏",
+  "b_birth": "1950-10-13",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "小林旭",
+  "a_birth": "1938-11-03",
+  "a_gender": "male",
+  "b": "美空ひばり",
+  "b_birth": "1937-05-29",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "亀梨和也",
+  "a_birth": "1986-02-23",
+  "a_gender": "male",
+  "b": "田中みな実",
+  "b_birth": "1986-11-23",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "中丸雄一",
+  "a_birth": "1983-09-04",
+  "a_gender": "male",
+  "b": "笹崎里菜",
+  "b_birth": "1992-04-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "髙橋真梨子",
+  "a_birth": "1949-03-06",
+  "a_gender": "female",
+  "b": "ヘンリー広瀬",
+  "b_birth": "1943-11-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "二谷友里恵",
+  "a_birth": "1964-11-16",
+  "a_gender": "female",
+  "b": "郷ひろみ",
+  "b_birth": "1955-10-18",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "佐野瑞樹 (アナウンサー)",
+  "a_birth": "1971-12-09",
+  "a_gender": "male",
+  "b": "戸塚貴久子",
+  "b_birth": "1972-10-07",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "福山雅治",
+  "a_birth": "1969-02-06",
+  "a_gender": "male",
+  "b": "吹石一恵",
+  "b_birth": "1982-09-28",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "石川秀美",
+  "a_birth": "1966-07-13",
+  "a_gender": "female",
+  "b": "薬丸裕英",
+  "b_birth": "1966-02-19",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "中島めぐみ (アナウンサー)",
+  "a_birth": "1987-06-05",
+  "a_gender": "female",
+  "b": "林弘典",
+  "b_birth": "1977-07-07",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "羽鳥慎一",
+  "a_birth": "1971-03-24",
+  "a_gender": "male",
+  "b": "渡辺千穂",
+  "b_birth": "1972-10-18",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "渡辺徹 (俳優)",
+  "a_birth": "1961-05-12",
+  "a_gender": "male",
+  "b": "榊原郁恵",
+  "b_birth": "1959-05-08",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "中村芝翫 (8代目)",
+  "a_birth": "1965-08-31",
+  "a_gender": "male",
+  "b": "三田寛子",
+  "b_birth": "1966-01-27",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "伊丹十三",
+  "a_birth": "1933-05-15",
+  "a_gender": "male",
+  "b": "川喜多和子",
+  "b_birth": "1940-02-01",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "中村倫也 (俳優)",
+  "a_birth": "1986-12-24",
+  "a_gender": "male",
+  "b": "水卜麻美",
+  "b_birth": "1987-04-10",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "森雅之 (俳優)",
+  "a_birth": "1911-01-13",
+  "a_gender": "male",
+  "b": "堀越節子",
+  "b_birth": "1915-07-16",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "川﨑麻世",
+  "a_birth": "1963-03-01",
+  "a_gender": "male",
+  "b": "花音 (タレント)",
+  "b_birth": "1984-06-02",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "速水亮",
+  "a_birth": "1949-11-14",
+  "a_gender": "male",
+  "b": "美山尚子",
+  "b_birth": "1952-01-13",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "山本耕一 (俳優)",
+  "a_birth": "1935-03-02",
+  "a_gender": "male",
+  "b": "小林千登勢",
+  "b_birth": "1937-02-13",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "津川雅彦",
+  "a_birth": "1940-01-02",
+  "a_gender": "male",
+  "b": "朝丘雪路",
+  "b_birth": "1935-07-23",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "田中圭",
+  "a_birth": "1984-07-10",
+  "a_gender": "male",
+  "b": "さくら (タレント)",
+  "b_birth": "1983-08-31",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ヘイリー・ミルズ",
+  "a_birth": "1946-04-18",
+  "a_gender": "female",
+  "b": "ロイ・ボールティング",
+  "b_birth": "1913-12-21",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "岡千絵",
+  "a_birth": "1973-07-28",
+  "a_gender": "female",
+  "b": "大澄賢也",
+  "b_birth": "1965-10-26",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "杏 (女優)",
+  "a_birth": "1986-04-14",
+  "a_gender": "female",
+  "b": "東出昌大",
+  "b_birth": "1988-02-01",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "有馬稲子",
+  "a_birth": "1932-04-03",
+  "a_gender": "female",
+  "b": "萬屋錦之介",
+  "b_birth": "1932-11-20",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "小川知子 (女優)",
+  "a_birth": "1949-01-26",
+  "a_gender": "female",
+  "b": "林与一",
+  "b_birth": "1942-02-14",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "シモーヌ・シニョレ",
+  "a_birth": "1921-03-25",
+  "a_gender": "female",
+  "b": "イヴ・アレグレ",
+  "b_birth": "1907-10-13",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "八千草薫",
+  "a_birth": "1931-01-06",
+  "a_gender": "female",
+  "b": "谷口千吉",
+  "b_birth": "1912-02-19",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "宮崎謙介",
+  "a_birth": "1981-01-17",
+  "a_gender": "male",
+  "b": "加藤鮎子",
+  "b_birth": "1979-04-19",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "金子恵美 (1978年生の政治家)",
+  "a_birth": "1978-02-27",
+  "a_gender": "female",
+  "b": "宮崎謙介",
+  "b_birth": "1981-01-17",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "ベッキー",
+  "a_birth": "1984-03-06",
+  "a_gender": "female",
+  "b": "片岡保幸",
+  "b_birth": "1983-02-17",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "林寛子 (タレント)",
+  "a_birth": "1959-10-16",
+  "a_gender": "female",
+  "b": "黒澤久雄",
+  "b_birth": "1945-12-20",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "中山麻理",
+  "a_birth": "1948-02-01",
+  "a_gender": "female",
+  "b": "三田村邦彦",
+  "b_birth": "1953-10-22",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "今井絵理子",
+  "a_birth": "1983-09-22",
+  "a_gender": "female",
+  "b": "SHOGO (歌手)",
+  "b_birth": "1980-03-24",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "高畑充希",
+  "a_birth": "1991-12-14",
+  "a_gender": "female",
+  "b": "岡田将生",
+  "b_birth": "1989-08-15",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "田中美奈子",
+  "a_birth": "1967-09-12",
+  "a_gender": "female",
+  "b": "岡田太郎",
+  "b_birth": "1974-04-15",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "国仲涼子",
+  "a_birth": "1979-06-09",
+  "a_gender": "female",
+  "b": "向井理",
+  "b_birth": "1982-02-07",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "浅田美代子",
+  "a_birth": "1956-02-15",
+  "a_gender": "female",
+  "b": "吉田拓郎",
+  "b_birth": "1946-04-05",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "庄司智春",
+  "a_birth": "1976-01-01",
+  "a_gender": "male",
+  "b": "藤本美貴",
+  "b_birth": "1985-02-26",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "竹内都子",
+  "a_birth": "1962-02-05",
+  "a_gender": "female",
+  "b": "菅原大吉",
+  "b_birth": "1960-04-14",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "徳永有美",
+  "a_birth": "1975-08-14",
+  "a_gender": "female",
+  "b": "内村光良",
+  "b_birth": "1964-07-22",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "豊本明長",
+  "a_birth": "1975-06-06",
+  "a_gender": "male",
+  "b": "上林愛貴",
+  "b_birth": "1976-09-02",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "三田寛子",
+  "a_birth": "1966-01-27",
+  "a_gender": "female",
+  "b": "中村芝翫 (8代目)",
+  "b_birth": "1965-08-31",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "秋元康",
+  "a_birth": "1958-05-02",
+  "a_gender": "male",
+  "b": "高井麻巳子",
+  "b_birth": "1966-12-28",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "降谷建志",
+  "a_birth": "1979-02-09",
+  "a_gender": "male",
+  "b": "MEGUMI",
+  "b_birth": "1981-09-25",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "内田裕也",
+  "a_birth": "1939-11-17",
+  "a_gender": "male",
+  "b": "樹木希林",
+  "b_birth": "1943-01-15",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "ヘザー・ロックリア",
+  "a_birth": "1961-09-25",
+  "a_gender": "female",
+  "b": "リッチー・サンボラ",
+  "b_birth": "1959-07-11",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "古谷徹",
+  "a_birth": "1953-07-31",
+  "a_gender": "male",
+  "b": "小山茉美",
+  "b_birth": "1955-01-17",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "袴田吉彦",
+  "a_birth": "1973-07-16",
+  "a_gender": "male",
+  "b": "河中あい",
+  "b_birth": "1985-03-03",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "坂田藤十郎 (4代目)",
+  "a_birth": "1931-12-31",
+  "a_gender": "male",
+  "b": "扇千景",
+  "b_birth": "1933-05-10",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ジュード・ロウ",
+  "a_birth": "1972-12-29",
+  "a_gender": "male",
+  "b": "サディ・フロスト",
+  "b_birth": "1965-06-19",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "向井真理子",
+  "a_birth": "1937-10-13",
+  "a_gender": "female",
+  "b": "朝戸鉄也",
+  "b_birth": "1935-07-25",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "ジャン＝ルイ・トランティニャン",
+  "a_birth": "1930-12-11",
+  "a_gender": "male",
+  "b": "ステファーヌ・オードラン",
+  "b_birth": "1932-11-02",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ミヤコ蝶々",
+  "a_birth": "1920-07-06",
+  "a_gender": "female",
+  "b": "三遊亭柳枝",
+  "b_birth": "1903-12-05",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "イーサン・ホーク",
+  "a_birth": "1970-11-06",
+  "a_gender": "male",
+  "b": "ユマ・サーマン",
+  "b_birth": "1970-04-29",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "ダイアン・クルーガー",
+  "a_birth": "1976-07-15",
+  "a_gender": "female",
+  "b": "ギヨーム・カネ",
+  "b_birth": "1973-04-10",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "佐藤B作",
+  "a_birth": "1949-02-13",
+  "a_gender": "male",
+  "b": "あめくみちこ",
+  "b_birth": "1963-11-14",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "イメルダ・スタウントン",
+  "a_birth": "1956-01-09",
+  "a_gender": "female",
+  "b": "ジム・カーター",
+  "b_birth": "1948-08-19",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "山口豪久",
+  "a_birth": "1945-01-25",
+  "a_gender": "male",
+  "b": "山口千枝",
+  "b_birth": "1948-04-01",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ユマ・サーマン",
+  "a_birth": "1970-04-29",
+  "a_gender": "female",
+  "b": "ゲイリー・オールドマン",
+  "b_birth": "1958-03-21",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "イヴ・モンタン",
+  "a_birth": "1921-10-13",
+  "a_gender": "male",
+  "b": "シモーヌ・シニョレ",
+  "b_birth": "1921-03-25",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "デイヴィッド・ドゥカヴニー",
+  "a_birth": "1960-08-07",
+  "a_gender": "male",
+  "b": "ティア・レオーニ",
+  "b_birth": "1966-02-25",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "藤谷美和子",
+  "a_birth": "1963-03-10",
+  "a_gender": "female",
+  "b": "岡村俊一",
+  "b_birth": "1962-01-19",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "花園ひろみ",
+  "a_birth": "1940-09-01",
+  "a_gender": "female",
+  "b": "山城新伍",
+  "b_birth": "1938-11-10",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "ハル・ベリー",
+  "a_birth": "1966-08-14",
+  "a_gender": "female",
+  "b": "デビッド・ジャスティス",
+  "b_birth": "1966-04-14",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "岩下志麻",
+  "a_birth": "1941-01-03",
+  "a_gender": "female",
+  "b": "篠田正浩",
+  "b_birth": "1931-03-09",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "ジェーン・フォンダ",
+  "a_birth": "1937-12-21",
+  "a_gender": "female",
+  "b": "ロジェ・ヴァディム",
+  "b_birth": "1928-01-26",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "大原麗子",
+  "a_birth": "1946-11-13",
+  "a_gender": "female",
+  "b": "渡瀬恒彦",
+  "b_birth": "1944-07-28",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "ダリル・ハンナ",
+  "a_birth": "1960-12-03",
+  "a_gender": "female",
+  "b": "ニール・ヤング",
+  "b_birth": "1945-11-12",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "コアラ (お笑い芸人)",
+  "a_birth": "1969-02-07",
+  "a_gender": "male",
+  "b": "三原じゅん子",
+  "b_birth": "1964-09-13",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "小原正子",
+  "a_birth": "1975-10-23",
+  "a_gender": "female",
+  "b": "マック鈴木",
+  "b_birth": "1975-05-31",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "原田伸郎",
+  "a_birth": "1951-10-01",
+  "a_gender": "male",
+  "b": "高倉美貴",
+  "b_birth": "1960-12-14",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "九十九一",
+  "a_birth": "1952-11-01",
+  "a_gender": "male",
+  "b": "住友優子",
+  "b_birth": "1968-07-11",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "MEGUMI",
+  "a_birth": "1981-09-25",
+  "a_gender": "female",
+  "b": "降谷建志",
+  "b_birth": "1979-02-09",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "ほな・いこか",
+  "a_birth": "1989-08-22",
+  "a_gender": "female",
+  "b": "柄本時生",
+  "b_birth": "1989-10-17",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "蓮舫",
+  "a_birth": "1967-11-28",
+  "a_gender": "female",
+  "b": "村田信之",
+  "b_birth": "1966-05-27",
+  "b_gender": null,
+  "divorced": true
+ },
+ {
+  "a": "大空眞弓",
+  "a_birth": "1940-03-10",
+  "a_gender": "female",
+  "b": "勝呂誉",
+  "b_birth": "1940-06-01",
+  "b_gender": "male",
+  "divorced": true
+ },
+ {
+  "a": "後藤田正純",
+  "a_birth": "1969-08-05",
+  "a_gender": "male",
+  "b": "水野真紀",
+  "b_birth": "1970-03-28",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "和由布子",
+  "a_birth": "1959-04-29",
+  "a_gender": "female",
+  "b": "五木ひろし",
+  "b_birth": "1948-03-14",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "沢尻エリカ",
+  "a_birth": "1986-04-08",
+  "a_gender": "female",
+  "b": "高城剛",
+  "b_birth": "1964-08-18",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "押尾学",
+  "a_birth": "1978-05-06",
+  "a_gender": "male",
+  "b": "矢田亜希子",
+  "b_birth": "1978-12-23",
+  "b_gender": "female",
+  "divorced": true
+ },
+ {
+  "a": "高知東生",
+  "a_birth": "1964-12-22",
+  "a_gender": "male",
+  "b": "あいだもも",
+  "b_birth": "1970-06-18",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "高樹沙耶",
+  "a_birth": "1963-08-21",
+  "a_gender": "female",
+  "b": "中西圭三",
+  "b_birth": "1964-11-11",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "いしだ壱成",
+  "a_birth": "1974-12-07",
+  "a_gender": "male",
+  "b": "三宅えみ",
+  "b_birth": "1977-12-19",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "山本圭一",
+  "a_birth": "1968-02-23",
+  "a_gender": "male",
+  "b": "西野未姫",
+  "b_birth": "1999-04-04",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "本宮泰風",
+  "a_birth": "1972-02-07",
+  "a_gender": "male",
+  "b": "松本明子",
+  "b_birth": "1966-04-08",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "高橋英樹 (俳優)",
+  "a_birth": "1944-02-10",
+  "a_gender": "male",
+  "b": "小林亜紀子",
+  "b_birth": "1948-04-09",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "川口浩 (俳優)",
+  "a_birth": "1936-08-22",
+  "a_gender": "male",
+  "b": "野添ひとみ",
+  "b_birth": "1937-02-11",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "高橋昌也 (俳優)",
+  "a_birth": "1930-03-16",
+  "a_gender": null,
+  "b": "加藤治子",
+  "b_birth": "1922-11-24",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "水嶋ヒロ",
+  "a_birth": "1984-04-13",
+  "a_gender": "male",
+  "b": "絢香",
+  "b_birth": "1987-12-18",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "ローレンス・オリヴィエ",
+  "a_birth": "1907-05-22",
+  "a_gender": "male",
+  "b": "ジル・エズモンド",
+  "b_birth": "1908-01-26",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "丈 (俳優)",
+  "a_birth": "1966-01-29",
+  "a_gender": "male",
+  "b": "白石さおり",
+  "b_birth": "1969-12-05",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "尾上菊五郎 (7代目)",
+  "a_birth": "1942-10-02",
+  "a_gender": null,
+  "b": "富司純子",
+  "b_birth": "1945-12-01",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "山本圭",
+  "a_birth": "1940-07-01",
+  "a_gender": "male",
+  "b": "小川誠子",
+  "b_birth": "1951-04-01",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "小雪 (女優)",
+  "a_birth": "1976-12-18",
+  "a_gender": null,
+  "b": "松山ケンイチ",
+  "b_birth": "1985-03-05",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "内藤洋子 (女優)",
+  "a_birth": "1950-05-28",
+  "a_gender": "female",
+  "b": "喜多嶋修",
+  "b_birth": "1949-02-03",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "りょう (女優)",
+  "a_birth": "1973-01-17",
+  "a_gender": "female",
+  "b": "TOSHI-LOW",
+  "b_birth": "1974-11-09",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "美村里江",
+  "a_birth": "1984-06-15",
+  "a_gender": "female",
+  "b": "金聖響",
+  "b_birth": "1970-01-12",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "ジーン・シモンズ (女優)",
+  "a_birth": "1929-01-31",
+  "a_gender": "female",
+  "b": "スチュワート・グレンジャー",
+  "b_birth": "1913-05-06",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "小川眞由美",
+  "a_birth": "1939-12-11",
+  "a_gender": "female",
+  "b": "細川俊之",
+  "b_birth": "1940-12-15",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "岡田茉莉子",
+  "a_birth": "1933-01-11",
+  "a_gender": "female",
+  "b": "吉田喜重",
+  "b_birth": "1933-02-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "ソフィア・ローレン",
+  "a_birth": "1934-09-20",
+  "a_gender": "female",
+  "b": "カルロ・ポンティ",
+  "b_birth": "1912-12-11",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "山口智子",
+  "a_birth": "1964-10-20",
+  "a_gender": "female",
+  "b": "唐沢寿明",
+  "b_birth": "1963-06-03",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "スザンヌ (タレント)",
+  "a_birth": "1986-10-28",
+  "a_gender": "female",
+  "b": "斉藤和巳",
+  "b_birth": "1977-11-30",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "沙羅 (ものまねタレント)",
+  "a_birth": "1983-01-28",
+  "a_gender": null,
+  "b": "たむたむ",
+  "b_birth": "1985-06-07",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "淡輪ゆき",
+  "a_birth": "1992-10-10",
+  "a_gender": null,
+  "b": "浅村栄斗",
+  "b_birth": "1990-11-12",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "寿美花代",
+  "a_birth": "1932-02-06",
+  "a_gender": "female",
+  "b": "高島忠夫",
+  "b_birth": "1930-07-27",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "麻丘めぐみ",
+  "a_birth": "1955-10-11",
+  "a_gender": "female",
+  "b": "渡邉光男",
+  "b_birth": "1948-09-27",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "五月みどり",
+  "a_birth": "1939-10-21",
+  "a_gender": "female",
+  "b": "西川幸男",
+  "b_birth": "1925-07-15",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "AKINA (1985年生の歌手)",
+  "a_birth": "1985-06-19",
+  "a_gender": null,
+  "b": "ビビる大木",
+  "b_birth": "1974-09-29",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "越路吹雪",
+  "a_birth": "1924-02-18",
+  "a_gender": null,
+  "b": "内藤法美",
+  "b_birth": "1929-11-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "TAIGA",
+  "a_birth": "1975-11-20",
+  "a_gender": null,
+  "b": "近江知永",
+  "b_birth": "1982-10-13",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "粗品 (お笑い芸人)",
+  "a_birth": "1993-01-07",
+  "a_gender": null,
+  "b": "秋山衣梨佳",
+  "b_birth": "1994-11-18",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "サラマンダーゆみみ",
+  "a_birth": "1982-07-06",
+  "a_gender": null,
+  "b": "笑福亭茶光",
+  "b_birth": "1980-05-29",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "西川きよし",
+  "a_birth": "1946-07-02",
+  "a_gender": null,
+  "b": "西川ヘレン",
+  "b_birth": "1946-10-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "アイドル鳥越",
+  "a_birth": "1994-10-28",
+  "a_gender": null,
+  "b": "パーマ大佐",
+  "b_birth": "1993-08-26",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "松本明子",
+  "a_birth": "1966-04-08",
+  "a_gender": null,
+  "b": "本宮泰風",
+  "b_birth": "1972-02-07",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "鉄平 (タレント)",
+  "a_birth": "1978-04-26",
+  "a_gender": "male",
+  "b": "高田志織",
+  "b_birth": "2003-10-22",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "枡田絵理奈",
+  "a_birth": "1985-12-25",
+  "a_gender": "female",
+  "b": "堂林翔太",
+  "b_birth": "1991-08-17",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "薬丸裕英",
+  "a_birth": "1966-02-19",
+  "a_gender": null,
+  "b": "石川秀美",
+  "b_birth": "1966-07-13",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "福田萌",
+  "a_birth": "1985-06-05",
+  "a_gender": "female",
+  "b": "中田敦彦",
+  "b_birth": "1982-09-27",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "岡田美里",
+  "a_birth": "1961-08-24",
+  "a_gender": "male",
+  "b": "堺正章",
+  "b_birth": "1946-08-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "田中毅",
+  "a_birth": "1978-11-02",
+  "a_gender": null,
+  "b": "にわみきほ",
+  "b_birth": "1989-09-27",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "マービンJr.",
+  "a_birth": "1987-04-10",
+  "a_gender": null,
+  "b": "松丸ホルモン",
+  "b_birth": "1986-05-14",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "山田まりや",
+  "a_birth": "1980-03-05",
+  "a_gender": "female",
+  "b": "草野とおる",
+  "b_birth": "1968-01-03",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "矢部浩之",
+  "a_birth": "1971-10-23",
+  "a_gender": null,
+  "b": "青木裕子 (1983年生)",
+  "b_birth": "1983-01-07",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "西方凌",
+  "a_birth": "1980-08-27",
+  "a_gender": "female",
+  "b": "木村祐一",
+  "b_birth": "1963-02-09",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "柏原崇",
+  "a_birth": "1977-03-16",
+  "a_gender": null,
+  "b": "畑野ひろ子",
+  "b_birth": "1975-11-23",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "水卜麻美",
+  "a_birth": "1987-04-10",
+  "a_gender": null,
+  "b": "中村倫也 (俳優)",
+  "b_birth": "1986-12-24",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "中村雅俊",
+  "a_birth": "1951-02-01",
+  "a_gender": "male",
+  "b": "五十嵐淳子",
+  "b_birth": "1952-09-20",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "妻夫木聡",
+  "a_birth": "1980-12-13",
+  "a_gender": null,
+  "b": "マイコ (女優)",
+  "b_birth": "1985-03-15",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "及川光博",
+  "a_birth": "1969-10-24",
+  "a_gender": null,
+  "b": "檀れい",
+  "b_birth": "1971-08-04",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "檀れい",
+  "a_birth": "1971-08-04",
+  "a_gender": null,
+  "b": "及川光博",
+  "b_birth": "1969-10-24",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "松たか子",
+  "a_birth": "1977-06-10",
+  "a_gender": null,
+  "b": "佐橋佳幸",
+  "b_birth": "1961-09-07",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "宮﨑あおい",
+  "a_birth": "1985-11-30",
+  "a_gender": null,
+  "b": "高岡蒼佑",
+  "b_birth": "1982-02-08",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "富司純子",
+  "a_birth": "1945-12-01",
+  "a_gender": "female",
+  "b": "尾上菊五郎 (7代目)",
+  "b_birth": "1942-10-02",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "岸惠子",
+  "a_birth": "1932-08-11",
+  "a_gender": "female",
+  "b": "イヴ・シャンピ",
+  "b_birth": "1921-02-09",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "いしだあゆみ",
+  "a_birth": "1948-03-26",
+  "a_gender": "female",
+  "b": "萩原健一",
+  "b_birth": "1950-07-26",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "堀北真希",
+  "a_birth": "1988-10-06",
+  "a_gender": "female",
+  "b": "山本耕史",
+  "b_birth": "1976-10-31",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "上野樹里",
+  "a_birth": "1986-05-25",
+  "a_gender": "female",
+  "b": "和田唱",
+  "b_birth": "1975-12-01",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "山田五十鈴",
+  "a_birth": "1917-02-05",
+  "a_gender": "female",
+  "b": "月田一郎",
+  "b_birth": "1909-10-11",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "安藤サクラ",
+  "a_birth": "1986-02-18",
+  "a_gender": "female",
+  "b": "柄本佑",
+  "b_birth": "1986-12-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "ブレイク・ライヴリー",
+  "a_birth": "1987-08-25",
+  "a_gender": "female",
+  "b": "ライアン・レイノルズ",
+  "b_birth": "1976-10-23",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "賀来賢人",
+  "a_birth": "1989-07-03",
+  "a_gender": null,
+  "b": "榮倉奈々",
+  "b_birth": "1988-02-12",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "菅田将暉",
+  "a_birth": "1993-02-21",
+  "a_gender": null,
+  "b": "小松菜奈",
+  "b_birth": "1996-02-16",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "窪田正孝",
+  "a_birth": "1988-08-06",
+  "a_gender": null,
+  "b": "水川あさみ",
+  "b_birth": "1983-07-24",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "近藤洋介 (俳優)",
+  "a_birth": "1933-08-08",
+  "a_gender": null,
+  "b": "山本嘉子",
+  "b_birth": "1936-10-16",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ライアン・レイノルズ",
+  "a_birth": "1976-10-23",
+  "a_gender": "male",
+  "b": "スカーレット・ヨハンソン",
+  "b_birth": "1984-11-22",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "スカーレット・ヨハンソン",
+  "a_birth": "1984-11-22",
+  "a_gender": null,
+  "b": "ライアン・レイノルズ",
+  "b_birth": "1976-10-23",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "平良とみ",
+  "a_birth": "1928-11-05",
+  "a_gender": "female",
+  "b": "平良進",
+  "b_birth": "1934-12-18",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "ほしのあき",
+  "a_birth": "1977-03-14",
+  "a_gender": "female",
+  "b": "三浦皇成",
+  "b_birth": "1989-12-19",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "速水もこみち",
+  "a_birth": "1984-08-10",
+  "a_gender": null,
+  "b": "平山あや",
+  "b_birth": "1984-01-13",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "松坂桃李",
+  "a_birth": "1988-10-17",
+  "a_gender": null,
+  "b": "戸田恵梨香",
+  "b_birth": "1988-08-17",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "真風涼帆",
+  "a_birth": "1986-07-18",
+  "a_gender": "female",
+  "b": "勝矢",
+  "b_birth": "1975-05-08",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "平山あや",
+  "a_birth": "1984-01-13",
+  "a_gender": "female",
+  "b": "速水もこみち",
+  "b_birth": "1984-08-10",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "ケネス・ブラナー",
+  "a_birth": "1960-12-10",
+  "a_gender": "male",
+  "b": "エマ・トンプソン",
+  "b_birth": "1959-04-15",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "石橋杏奈",
+  "a_birth": "1992-07-12",
+  "a_gender": null,
+  "b": "松井裕樹",
+  "b_birth": "1995-10-30",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "戸田恵梨香",
+  "a_birth": "1988-08-17",
+  "a_gender": null,
+  "b": "松坂桃李",
+  "b_birth": "1988-10-17",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "二階堂ふみ",
+  "a_birth": "1994-09-21",
+  "a_gender": "male",
+  "b": "カズレーザー",
+  "b_birth": "1984-07-04",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "北川景子",
+  "a_birth": "1986-08-22",
+  "a_gender": null,
+  "b": "DAIGO",
+  "b_birth": "1978-04-08",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "安室奈美恵",
+  "a_birth": "1977-09-20",
+  "a_gender": null,
+  "b": "SAM (ダンサー)",
+  "b_birth": "1962-01-13",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "仲代達矢",
+  "a_birth": "1932-12-13",
+  "a_gender": "male",
+  "b": "宮崎恭子",
+  "b_birth": "1931-05-15",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "吾妻徳穂 (2代目)",
+  "a_birth": "1957-11-07",
+  "a_gender": null,
+  "b": "中村鴈治郎 (4代目)",
+  "b_birth": "1959-02-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "緒形直人",
+  "a_birth": "1967-09-22",
+  "a_gender": null,
+  "b": "仙道敦子",
+  "b_birth": "1969-09-28",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "松田翔太",
+  "a_birth": "1985-09-10",
+  "a_gender": "male",
+  "b": "秋元梢",
+  "b_birth": "1987-07-27",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "高橋洋子 (俳優)",
+  "a_birth": "1953-05-11",
+  "a_gender": "female",
+  "b": "三井誠 (ミュージシャン)",
+  "b_birth": "1950-10-06",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "中村勘九郎 (6代目)",
+  "a_birth": "1981-10-31",
+  "a_gender": null,
+  "b": "前田愛 (女優)",
+  "b_birth": "1983-10-04",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "松田龍平",
+  "a_birth": "1983-05-09",
+  "a_gender": null,
+  "b": "太田莉菜",
+  "b_birth": "1988-01-11",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "原田知世",
+  "a_birth": "1967-11-28",
+  "a_gender": null,
+  "b": "エドツワキ",
+  "b_birth": "1966-06-29",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "原田美枝子",
+  "a_birth": "1958-12-26",
+  "a_gender": "female",
+  "b": "石橋凌",
+  "b_birth": "1956-07-20",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "上戸彩",
+  "a_birth": "1985-09-14",
+  "a_gender": null,
+  "b": "EXILE HIRO",
+  "b_birth": "1969-06-01",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "マルシア",
+  "a_birth": "1969-02-14",
+  "a_gender": null,
+  "b": "大鶴義丹",
+  "b_birth": "1968-04-24",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "R-指定 (ラッパー)",
+  "a_birth": "1991-09-10",
+  "a_gender": "male",
+  "b": "江藤菜摘",
+  "b_birth": "1992-06-24",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "東山紀之",
+  "a_birth": "1966-09-30",
+  "a_gender": null,
+  "b": "木村佳乃",
+  "b_birth": "1976-04-10",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "夏目三久",
+  "a_birth": "1984-08-06",
+  "a_gender": null,
+  "b": "有吉弘行",
+  "b_birth": "1974-05-31",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "南沙織",
+  "a_birth": "1954-07-02",
+  "a_gender": null,
+  "b": "篠山紀信",
+  "b_birth": "1940-12-03",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "Melody.",
+  "a_birth": "1982-02-24",
+  "a_gender": null,
+  "b": "MIYAVI",
+  "b_birth": "1981-09-14",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "桐谷美玲",
+  "a_birth": "1989-12-16",
+  "a_gender": null,
+  "b": "三浦翔平",
+  "b_birth": "1988-06-03",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "安達祐実",
+  "a_birth": "1981-09-14",
+  "a_gender": null,
+  "b": "井戸田潤",
+  "b_birth": "1972-12-13",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "加島ちかえ",
+  "a_birth": "1989-02-13",
+  "a_gender": "female",
+  "b": "城咲仁",
+  "b_birth": "1977-09-23",
+  "b_gender": "male",
+  "divorced": false
+ },
+ {
+  "a": "濱口優",
+  "a_birth": "1972-01-29",
+  "a_gender": null,
+  "b": "南明奈",
+  "b_birth": "1989-05-15",
+  "b_gender": "female",
+  "divorced": false
+ },
+ {
+  "a": "広川ひかる",
+  "a_birth": "1970-10-06",
+  "a_gender": null,
+  "b": "上島竜兵",
+  "b_birth": "1961-01-20",
+  "b_gender": null,
+  "divorced": false
+ },
+ {
+  "a": "南光明",
+  "a_birth": "1895-06-30",
+  "a_gender": "male",
+  "b": "大林梅子",
+  "b_birth": "1907-06-24",
+  "b_gender": "female",
+  "divorced": false
+ }
+]
