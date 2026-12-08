@@ -1,4 +1,4 @@
-const CACHE_NAME = "uranai-m-v20261206a";
+const CACHE_NAME = "uranai-m-v20261208a";
 const ASSETS = [
   "./",
   "./index.html",

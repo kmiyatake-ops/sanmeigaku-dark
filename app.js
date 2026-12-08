@@ -1523,7 +1523,7 @@ function render(event) {
           <article>
             <h4>結婚に適した時期（結婚年齢）</h4>
             <div>${marriageAgesHtml}</div>
-            <div class="note-text-sm mt-6">大運・年運の支合（日支との引き合い）、三合会局の完成、結婚に良い星（禄存星・司禄星・石門星・玉堂星・牽牛星）の流れをもとに、天中殺期間を除外した時期を表示しています。断定ではなく目安として参考にしてください。なお芸能人1,079件の実際の結婚年は運気スコアほぼ平均値（51.4点）に分布しており、「この時期でなければ結婚できない」ものではありません。あくまでスムーズに進みやすい時期の目安です。</div>
+            <div class="note-text-sm mt-6">大運・年運の支合（日支との引き合い）、三合会局の完成、結婚に良い星（禄存星・司禄星・石門星・玉堂星・牽牛星）の流れをもとに、天中殺期間を除外した時期を表示しています。断定ではなく目安として参考にしてください。なお芸能人826件の実際の結婚年は運気スコアほぼ平均値（51.4点）に分布しており、「この時期でなければ結婚できない」ものではありません。あくまでスムーズに進みやすい時期の目安です。</div>
           </article>
           <article>
             <h4>恋愛しやすい時期</h4>
@@ -2010,7 +2010,7 @@ function render(event) {
 }
 
 document.body.classList.add("simple-mode");
-console.log("[app.js v20261206a] loaded. simple-mode:", document.body.classList.contains("simple-mode"));
+console.log("[app.js v20261208a] loaded. simple-mode:", document.body.classList.contains("simple-mode"));
 if (typeof navigator !== "undefined" && "serviceWorker" in navigator && typeof location !== "undefined" && location.protocol !== "file:") {
   navigator.serviceWorker.register("./sw.js").catch(() => {});
 }

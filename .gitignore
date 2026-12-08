@@ -16,3 +16,6 @@ patients_*.tsv
 # 収集途中成果物
 misfortune_progress.json
 misfortune_events.tsv
+*.bak
+*.bak2
+nul

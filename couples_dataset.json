@@ -6,7 +6,9 @@
   "b": "多岐川裕美",
   "b_birth": "1951-02-16",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1984,
+  "divorce_year": 1997
  },
  {
   "a": "上島竜兵",
@@ -14,8 +16,10 @@
   "a_gender": "male",
   "b": "広川ひかる",
   "b_birth": "1970-10-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 1994,
+  "divorce_year": null
  },
  {
   "a": "加藤和彦",
@@ -23,8 +27,10 @@
   "a_gender": "male",
   "b": "福井ミカ",
   "b_birth": "1949-04-17",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 1970,
+  "divorce_year": 1975
  },
  {
   "a": "神田沙也加",
@@ -33,7 +39,9 @@
   "b": "村田充",
   "b_birth": "1977-08-18",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2017,
+  "divorce_year": 2019
  },
  {
   "a": "窪寺昭",
@@ -42,7 +50,9 @@
   "b": "大森裕子",
   "b_birth": "1976-10-20",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "妹尾松子",
@@ -51,7 +61,9 @@
   "b": "南光明",
   "b_birth": "1895-06-30",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "竹内結子",
@@ -59,8 +71,10 @@
   "a_gender": "female",
   "b": "中村獅童 (2代目)",
   "b_birth": "1972-09-14",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2011,
+  "divorce_year": null
  },
  {
   "a": "田宮二郎",
@@ -69,7 +83,9 @@
   "b": "藤由紀子",
   "b_birth": "1942-12-17",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1965,
+  "divorce_year": null
  },
  {
   "a": "TENN",
@@ -77,8 +93,10 @@
   "a_gender": "male",
   "b": "上原多香子",
   "b_birth": "1983-01-14",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "東出昌大",
@@ -86,8 +104,10 @@
   "a_gender": "male",
   "b": "杏 (女優)",
   "b_birth": "1986-04-14",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2015,
+  "divorce_year": 2020
  },
  {
   "a": "渡部建",
@@ -96,7 +116,9 @@
   "b": "佐々木希",
   "b_birth": "1988-02-08",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2017,
+  "divorce_year": null
  },
  {
   "a": "山本圭壱",
@@ -105,7 +127,9 @@
   "b": "西野未姫",
   "b_birth": "1999-04-04",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2023,
+  "divorce_year": null
  },
  {
   "a": "田中みな実",
@@ -114,7 +138,9 @@
   "b": "亀梨和也",
   "b_birth": "1986-02-23",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2026,
+  "divorce_year": null
  },
  {
   "a": "松嶋尚美",
@@ -122,8 +148,11 @@
   "a_gender": "female",
   "b": "のイズ",
   "b_birth": "1969-12-24",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "b_gender_inferred": true,
+  "marriage_year": 2008,
+  "divorce_year": 2023
  },
  {
   "a": "藤原紀香",
@@ -131,8 +160,10 @@
   "a_gender": "female",
   "b": "陣内智則",
   "b_birth": "1974-02-22",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2007,
+  "divorce_year": 2009
  },
  {
   "a": "山口もえ",
@@ -140,8 +171,10 @@
   "a_gender": "female",
   "b": "田中裕二 (お笑い芸人)",
   "b_birth": "1965-01-10",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2008,
+  "divorce_year": 2009
  },
  {
   "a": "奥菜恵",
@@ -149,8 +182,10 @@
   "a_gender": "female",
   "b": "藤田晋",
   "b_birth": "1973-05-16",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2004,
+  "divorce_year": 2005
  },
  {
   "a": "矢田亜希子",
@@ -159,7 +194,9 @@
   "b": "押尾学",
   "b_birth": "1978-05-06",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2006,
+  "divorce_year": 2010
  },
  {
   "a": "水野美紀",
@@ -168,7 +205,9 @@
   "b": "唐橋充",
   "b_birth": "1977-05-30",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2016,
+  "divorce_year": 2025
  },
  {
   "a": "内田有紀",
@@ -176,8 +215,10 @@
   "a_gender": "female",
   "b": "吉岡秀隆",
   "b_birth": "1970-08-12",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2002,
+  "divorce_year": 2005
  },
  {
   "a": "菊川怜",
@@ -185,8 +226,10 @@
   "a_gender": "female",
   "b": "穐田誉輝",
   "b_birth": "1969-04-29",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2017,
+  "divorce_year": null
  },
  {
   "a": "中山エミリ",
@@ -195,7 +238,9 @@
   "b": "飯沼誠司",
   "b_birth": "1974-12-18",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2010,
+  "divorce_year": null
  },
  {
   "a": "榎本加奈子",
@@ -203,8 +248,10 @@
   "a_gender": "female",
   "b": "佐々木主浩",
   "b_birth": "1968-02-22",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2006,
+  "divorce_year": null
  },
  {
   "a": "中山美穂",
@@ -212,8 +259,10 @@
   "a_gender": "female",
   "b": "辻仁成",
   "b_birth": "1959-10-04",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2002,
+  "divorce_year": 2014
  },
  {
   "a": "森昌子",
@@ -221,8 +270,10 @@
   "a_gender": "female",
   "b": "森進一",
   "b_birth": "1947-11-18",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1986,
+  "divorce_year": 2001
  },
  {
   "a": "石田えり",
@@ -230,8 +281,10 @@
   "a_gender": "female",
   "b": "芳野藤丸",
   "b_birth": "1951-04-21",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1983,
+  "divorce_year": 1990
  },
  {
   "a": "大沢たかお",
@@ -239,8 +292,10 @@
   "a_gender": "male",
   "b": "広瀬香美",
   "b_birth": "1966-04-12",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 1995,
+  "divorce_year": 2006
  },
  {
   "a": "明石家さんま",
@@ -249,7 +304,9 @@
   "b": "大竹しのぶ",
   "b_birth": "1957-07-17",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1988,
+  "divorce_year": 1989
  },
  {
   "a": "石野真子",
@@ -257,8 +314,10 @@
   "a_gender": "female",
   "b": "長渕剛",
   "b_birth": "1956-09-07",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1981,
+  "divorce_year": 1982
  },
  {
   "a": "榊原郁恵",
@@ -267,7 +326,9 @@
   "b": "渡辺徹 (俳優)",
   "b_birth": "1961-05-12",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1987,
+  "divorce_year": null
  },
  {
   "a": "三浦友和",
@@ -276,7 +337,9 @@
   "b": "山口百恵",
   "b_birth": "1959-01-17",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2007,
+  "divorce_year": null
  },
  {
   "a": "田原俊彦",
@@ -285,7 +348,9 @@
   "b": "向井田彩子",
   "b_birth": "1971-09-23",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "古手川祐子",
@@ -294,7 +359,9 @@
   "b": "田中健 (俳優)",
   "b_birth": "1951-03-06",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1986,
+  "divorce_year": 1999
  },
  {
   "a": "樹木希林",
@@ -303,7 +370,9 @@
   "b": "岸田森",
   "b_birth": "1939-10-17",
   "b_gender": "male",
-  "divorced": true
+  "divorced": false,
+  "marriage_year": 1985,
+  "divorce_year": null
  },
  {
   "a": "牧瀬里穂",
@@ -311,8 +380,10 @@
   "a_gender": "female",
   "b": "NIGO",
   "b_birth": "1970-12-23",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2008,
+  "divorce_year": null
  },
  {
   "a": "山瀬まみ",
@@ -321,7 +392,9 @@
   "b": "中上雅巳",
   "b_birth": "1972-02-19",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1999,
+  "divorce_year": null
  },
  {
   "a": "城島茂",
@@ -330,7 +403,9 @@
   "b": "菊池梨沙",
   "b_birth": "1995-06-03",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2019,
+  "divorce_year": null
  },
  {
   "a": "堂本剛",
@@ -339,7 +414,9 @@
   "b": "百田夏菜子",
   "b_birth": "1994-07-12",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2024,
+  "divorce_year": null
  },
  {
   "a": "有吉弘行",
@@ -347,8 +424,10 @@
   "a_gender": "male",
   "b": "夏目三久",
   "b_birth": "1984-08-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2021,
+  "divorce_year": null
  },
  {
   "a": "中田敦彦",
@@ -357,7 +436,9 @@
   "b": "福田萌",
   "b_birth": "1985-06-05",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "小木博明",
@@ -365,8 +446,10 @@
   "a_gender": "male",
   "b": "森山奈歩",
   "b_birth": "1971-12-05",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2006,
+  "divorce_year": null
  },
  {
   "a": "工藤静香",
@@ -374,8 +457,10 @@
   "a_gender": "female",
   "b": "木村拓哉",
   "b_birth": "1972-11-13",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2000,
+  "divorce_year": null
  },
  {
   "a": "優香",
@@ -384,7 +469,9 @@
   "b": "青木崇高",
   "b_birth": "1980-03-14",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "夏目雅子",
@@ -392,8 +479,10 @@
   "a_gender": "female",
   "b": "伊集院静",
   "b_birth": "1950-02-09",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1984,
+  "divorce_year": null
  },
  {
   "a": "松本人志",
@@ -402,7 +491,9 @@
   "b": "伊原凛",
   "b_birth": "1982-10-24",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2009,
+  "divorce_year": null
  },
  {
   "a": "浜田雅功",
@@ -411,7 +502,9 @@
   "b": "小川菜摘",
   "b_birth": "1962-12-30",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1989,
+  "divorce_year": null
  },
  {
   "a": "岡江久美子",
@@ -420,7 +513,9 @@
   "b": "大和田獏",
   "b_birth": "1950-10-13",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1983,
+  "divorce_year": 1998
  },
  {
   "a": "小林旭",
@@ -429,16 +524,9 @@
   "b": "美空ひばり",
   "b_birth": "1937-05-29",
   "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "亀梨和也",
-  "a_birth": "1986-02-23",
-  "a_gender": "male",
-  "b": "田中みな実",
-  "b_birth": "1986-11-23",
-  "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1962,
+  "divorce_year": null
  },
  {
   "a": "中丸雄一",
@@ -446,8 +534,10 @@
   "a_gender": "male",
   "b": "笹崎里菜",
   "b_birth": "1992-04-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2024,
+  "divorce_year": null
  },
  {
   "a": "髙橋真梨子",
@@ -455,8 +545,10 @@
   "a_gender": "female",
   "b": "ヘンリー広瀬",
   "b_birth": "1943-11-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "二谷友里恵",
@@ -464,8 +556,10 @@
   "a_gender": "female",
   "b": "郷ひろみ",
   "b_birth": "1955-10-18",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1987,
+  "divorce_year": 1998
  },
  {
   "a": "佐野瑞樹 (アナウンサー)",
@@ -473,8 +567,10 @@
   "a_gender": "male",
   "b": "戸塚貴久子",
   "b_birth": "1972-10-07",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2000,
+  "divorce_year": 2004
  },
  {
   "a": "福山雅治",
@@ -483,7 +579,9 @@
   "b": "吹石一恵",
   "b_birth": "1982-09-28",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2015,
+  "divorce_year": null
  },
  {
   "a": "石川秀美",
@@ -491,8 +589,10 @@
   "a_gender": "female",
   "b": "薬丸裕英",
   "b_birth": "1966-02-19",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1990,
+  "divorce_year": null
  },
  {
   "a": "中島めぐみ (アナウンサー)",
@@ -500,8 +600,10 @@
   "a_gender": "female",
   "b": "林弘典",
   "b_birth": "1977-07-07",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "羽鳥慎一",
@@ -509,17 +611,10 @@
   "a_gender": "male",
   "b": "渡辺千穂",
   "b_birth": "1972-10-18",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "渡辺徹 (俳優)",
-  "a_birth": "1961-05-12",
-  "a_gender": "male",
-  "b": "榊原郁恵",
-  "b_birth": "1959-05-08",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2014,
+  "divorce_year": null
  },
  {
   "a": "中村芝翫 (8代目)",
@@ -527,8 +622,10 @@
   "a_gender": "male",
   "b": "三田寛子",
   "b_birth": "1966-01-27",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "伊丹十三",
@@ -536,8 +633,10 @@
   "a_gender": "male",
   "b": "川喜多和子",
   "b_birth": "1940-02-01",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 1969,
+  "divorce_year": null
  },
  {
   "a": "中村倫也 (俳優)",
@@ -545,8 +644,10 @@
   "a_gender": "male",
   "b": "水卜麻美",
   "b_birth": "1987-04-10",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2023,
+  "divorce_year": null
  },
  {
   "a": "森雅之 (俳優)",
@@ -555,7 +656,9 @@
   "b": "堀越節子",
   "b_birth": "1915-07-16",
   "b_gender": "female",
-  "divorced": true
+  "divorced": false,
+  "marriage_year": 1967,
+  "divorce_year": null
  },
  {
   "a": "川﨑麻世",
@@ -564,7 +667,9 @@
   "b": "花音 (タレント)",
   "b_birth": "1984-06-02",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1990,
+  "divorce_year": 1993
  },
  {
   "a": "速水亮",
@@ -573,7 +678,9 @@
   "b": "美山尚子",
   "b_birth": "1952-01-13",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1975,
+  "divorce_year": 1991
  },
  {
   "a": "山本耕一 (俳優)",
@@ -582,7 +689,9 @@
   "b": "小林千登勢",
   "b_birth": "1937-02-13",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1997,
+  "divorce_year": null
  },
  {
   "a": "津川雅彦",
@@ -591,7 +700,9 @@
   "b": "朝丘雪路",
   "b_birth": "1935-07-23",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1973,
+  "divorce_year": 2004
  },
  {
   "a": "田中圭",
@@ -600,7 +711,9 @@
   "b": "さくら (タレント)",
   "b_birth": "1983-08-31",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2011,
+  "divorce_year": null
  },
  {
   "a": "ヘイリー・ミルズ",
@@ -608,8 +721,10 @@
   "a_gender": "female",
   "b": "ロイ・ボールティング",
   "b_birth": "1913-12-21",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2019,
+  "divorce_year": null
  },
  {
   "a": "岡千絵",
@@ -618,16 +733,9 @@
   "b": "大澄賢也",
   "b_birth": "1965-10-26",
   "b_gender": "male",
-  "divorced": false
- },
- {
-  "a": "杏 (女優)",
-  "a_birth": "1986-04-14",
-  "a_gender": "female",
-  "b": "東出昌大",
-  "b_birth": "1988-02-01",
-  "b_gender": null,
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1989,
+  "divorce_year": 2000
  },
  {
   "a": "有馬稲子",
@@ -635,8 +743,10 @@
   "a_gender": "female",
   "b": "萬屋錦之介",
   "b_birth": "1932-11-20",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1961,
+  "divorce_year": 1965
  },
  {
   "a": "小川知子 (女優)",
@@ -645,7 +755,9 @@
   "b": "林与一",
   "b_birth": "1942-02-14",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1977,
+  "divorce_year": 1983
  },
  {
   "a": "シモーヌ・シニョレ",
@@ -653,8 +765,10 @@
   "a_gender": "female",
   "b": "イヴ・アレグレ",
   "b_birth": "1907-10-13",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1959,
+  "divorce_year": null
  },
  {
   "a": "八千草薫",
@@ -662,8 +776,10 @@
   "a_gender": "female",
   "b": "谷口千吉",
   "b_birth": "1912-02-19",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2007,
+  "divorce_year": 2012
  },
  {
   "a": "宮崎謙介",
@@ -671,8 +787,10 @@
   "a_gender": "male",
   "b": "加藤鮎子",
   "b_birth": "1979-04-19",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2006,
+  "divorce_year": 2009
  },
  {
   "a": "金子恵美 (1978年生の政治家)",
@@ -680,8 +798,10 @@
   "a_gender": "female",
   "b": "宮崎謙介",
   "b_birth": "1981-01-17",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2015,
+  "divorce_year": null
  },
  {
   "a": "ベッキー",
@@ -689,8 +809,10 @@
   "a_gender": "female",
   "b": "片岡保幸",
   "b_birth": "1983-02-17",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2011,
+  "divorce_year": null
  },
  {
   "a": "林寛子 (タレント)",
@@ -699,7 +821,9 @@
   "b": "黒澤久雄",
   "b_birth": "1945-12-20",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1980,
+  "divorce_year": 1994
  },
  {
   "a": "中山麻理",
@@ -708,7 +832,9 @@
   "b": "三田村邦彦",
   "b_birth": "1953-10-22",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1980,
+  "divorce_year": 1999
  },
  {
   "a": "今井絵理子",
@@ -716,8 +842,10 @@
   "a_gender": "female",
   "b": "SHOGO (歌手)",
   "b_birth": "1980-03-24",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2004,
+  "divorce_year": 2007
  },
  {
   "a": "高畑充希",
@@ -725,8 +853,10 @@
   "a_gender": "female",
   "b": "岡田将生",
   "b_birth": "1989-08-15",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2024,
+  "divorce_year": null
  },
  {
   "a": "田中美奈子",
@@ -735,7 +865,9 @@
   "b": "岡田太郎",
   "b_birth": "1974-04-15",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1991,
+  "divorce_year": 2005
  },
  {
   "a": "国仲涼子",
@@ -744,7 +876,9 @@
   "b": "向井理",
   "b_birth": "1982-02-07",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2014,
+  "divorce_year": null
  },
  {
   "a": "浅田美代子",
@@ -753,7 +887,9 @@
   "b": "吉田拓郎",
   "b_birth": "1946-04-05",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1977,
+  "divorce_year": 1983
  },
  {
   "a": "庄司智春",
@@ -761,8 +897,10 @@
   "a_gender": "male",
   "b": "藤本美貴",
   "b_birth": "1985-02-26",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2009,
+  "divorce_year": null
  },
  {
   "a": "竹内都子",
@@ -771,7 +909,9 @@
   "b": "菅原大吉",
   "b_birth": "1960-04-14",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "徳永有美",
@@ -779,8 +919,10 @@
   "a_gender": "female",
   "b": "内村光良",
   "b_birth": "1964-07-22",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2005,
+  "divorce_year": null
  },
  {
   "a": "豊本明長",
@@ -788,17 +930,10 @@
   "a_gender": "male",
   "b": "上林愛貴",
   "b_birth": "1976-09-02",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "三田寛子",
-  "a_birth": "1966-01-27",
-  "a_gender": "female",
-  "b": "中村芝翫 (8代目)",
-  "b_birth": "1965-08-31",
-  "b_gender": "male",
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2017,
+  "divorce_year": null
  },
  {
   "a": "秋元康",
@@ -807,7 +942,9 @@
   "b": "高井麻巳子",
   "b_birth": "1966-12-28",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1993,
+  "divorce_year": null
  },
  {
   "a": "降谷建志",
@@ -816,7 +953,9 @@
   "b": "MEGUMI",
   "b_birth": "1981-09-25",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2008,
+  "divorce_year": 2023
  },
  {
   "a": "内田裕也",
@@ -824,8 +963,10 @@
   "a_gender": "male",
   "b": "樹木希林",
   "b_birth": "1943-01-15",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 1985,
+  "divorce_year": null
  },
  {
   "a": "ヘザー・ロックリア",
@@ -833,8 +974,10 @@
   "a_gender": "female",
   "b": "リッチー・サンボラ",
   "b_birth": "1959-07-11",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1986,
+  "divorce_year": 1993
  },
  {
   "a": "古谷徹",
@@ -842,8 +985,10 @@
   "a_gender": "male",
   "b": "小山茉美",
   "b_birth": "1955-01-17",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 1976,
+  "divorce_year": 1983
  },
  {
   "a": "袴田吉彦",
@@ -852,7 +997,9 @@
   "b": "河中あい",
   "b_birth": "1985-03-03",
   "b_gender": "female",
-  "divorced": true
+  "divorced": false,
+  "marriage_year": 2024,
+  "divorce_year": null
  },
  {
   "a": "坂田藤十郎 (4代目)",
@@ -861,7 +1008,9 @@
   "b": "扇千景",
   "b_birth": "1933-05-10",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1958,
+  "divorce_year": null
  },
  {
   "a": "ジュード・ロウ",
@@ -869,8 +1018,10 @@
   "a_gender": "male",
   "b": "サディ・フロスト",
   "b_birth": "1965-06-19",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 1988,
+  "divorce_year": 1997
  },
  {
   "a": "向井真理子",
@@ -879,7 +1030,9 @@
   "b": "朝戸鉄也",
   "b_birth": "1935-07-25",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1998,
+  "divorce_year": null
  },
  {
   "a": "ジャン＝ルイ・トランティニャン",
@@ -888,7 +1041,9 @@
   "b": "ステファーヌ・オードラン",
   "b_birth": "1932-11-02",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2007,
+  "divorce_year": null
  },
  {
   "a": "ミヤコ蝶々",
@@ -896,8 +1051,10 @@
   "a_gender": "female",
   "b": "三遊亭柳枝",
   "b_birth": "1903-12-05",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1973,
+  "divorce_year": null
  },
  {
   "a": "イーサン・ホーク",
@@ -906,7 +1063,9 @@
   "b": "ユマ・サーマン",
   "b_birth": "1970-04-29",
   "b_gender": "female",
-  "divorced": true
+  "divorced": false,
+  "marriage_year": 2008,
+  "divorce_year": null
  },
  {
   "a": "ダイアン・クルーガー",
@@ -915,7 +1074,9 @@
   "b": "ギヨーム・カネ",
   "b_birth": "1973-04-10",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2001,
+  "divorce_year": 2006
  },
  {
   "a": "佐藤B作",
@@ -924,7 +1085,9 @@
   "b": "あめくみちこ",
   "b_birth": "1963-11-14",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2001,
+  "divorce_year": null
  },
  {
   "a": "イメルダ・スタウントン",
@@ -933,7 +1096,9 @@
   "b": "ジム・カーター",
   "b_birth": "1948-08-19",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1985,
+  "divorce_year": null
  },
  {
   "a": "山口豪久",
@@ -942,7 +1107,9 @@
   "b": "山口千枝",
   "b_birth": "1948-04-01",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1972,
+  "divorce_year": null
  },
  {
   "a": "ユマ・サーマン",
@@ -951,7 +1118,9 @@
   "b": "ゲイリー・オールドマン",
   "b_birth": "1958-03-21",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 2009,
+  "divorce_year": 2015
  },
  {
   "a": "イヴ・モンタン",
@@ -960,7 +1129,9 @@
   "b": "シモーヌ・シニョレ",
   "b_birth": "1921-03-25",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1987,
+  "divorce_year": null
  },
  {
   "a": "デイヴィッド・ドゥカヴニー",
@@ -969,7 +1140,9 @@
   "b": "ティア・レオーニ",
   "b_birth": "1966-02-25",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1997,
+  "divorce_year": 2008
  },
  {
   "a": "藤谷美和子",
@@ -977,8 +1150,10 @@
   "a_gender": "female",
   "b": "岡村俊一",
   "b_birth": "1962-01-19",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2005,
+  "divorce_year": null
  },
  {
   "a": "花園ひろみ",
@@ -986,8 +1161,10 @@
   "a_gender": "female",
   "b": "山城新伍",
   "b_birth": "1938-11-10",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1966,
+  "divorce_year": 1985
  },
  {
   "a": "ハル・ベリー",
@@ -995,8 +1172,10 @@
   "a_gender": "female",
   "b": "デビッド・ジャスティス",
   "b_birth": "1966-04-14",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2013,
+  "divorce_year": 2015
  },
  {
   "a": "岩下志麻",
@@ -1004,8 +1183,10 @@
   "a_gender": "female",
   "b": "篠田正浩",
   "b_birth": "1931-03-09",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1962,
+  "divorce_year": 2002
  },
  {
   "a": "ジェーン・フォンダ",
@@ -1013,8 +1194,10 @@
   "a_gender": "female",
   "b": "ロジェ・ヴァディム",
   "b_birth": "1928-01-26",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1965,
+  "divorce_year": 1973
  },
  {
   "a": "大原麗子",
@@ -1023,7 +1206,9 @@
   "b": "渡瀬恒彦",
   "b_birth": "1944-07-28",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1982,
+  "divorce_year": 1983
  },
  {
   "a": "ダリル・ハンナ",
@@ -1031,8 +1216,10 @@
   "a_gender": "female",
   "b": "ニール・ヤング",
   "b_birth": "1945-11-12",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2018,
+  "divorce_year": null
  },
  {
   "a": "コアラ (お笑い芸人)",
@@ -1041,7 +1228,9 @@
   "b": "三原じゅん子",
   "b_birth": "1964-09-13",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1999,
+  "divorce_year": 2007
  },
  {
   "a": "小原正子",
@@ -1049,8 +1238,10 @@
   "a_gender": "female",
   "b": "マック鈴木",
   "b_birth": "1975-05-31",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2015,
+  "divorce_year": null
  },
  {
   "a": "原田伸郎",
@@ -1059,7 +1250,9 @@
   "b": "高倉美貴",
   "b_birth": "1960-12-14",
   "b_gender": "female",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1995,
+  "divorce_year": 2020
  },
  {
   "a": "九十九一",
@@ -1068,16 +1261,9 @@
   "b": "住友優子",
   "b_birth": "1968-07-11",
   "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "MEGUMI",
-  "a_birth": "1981-09-25",
-  "a_gender": "female",
-  "b": "降谷建志",
-  "b_birth": "1979-02-09",
-  "b_gender": "male",
-  "divorced": true
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "ほな・いこか",
@@ -1085,8 +1271,10 @@
   "a_gender": "female",
   "b": "柄本時生",
   "b_birth": "1989-10-17",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2017,
+  "divorce_year": 2022
  },
  {
   "a": "蓮舫",
@@ -1094,8 +1282,10 @@
   "a_gender": "female",
   "b": "村田信之",
   "b_birth": "1966-05-27",
-  "b_gender": null,
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1993,
+  "divorce_year": 2020
  },
  {
   "a": "大空眞弓",
@@ -1104,7 +1294,9 @@
   "b": "勝呂誉",
   "b_birth": "1940-06-01",
   "b_gender": "male",
-  "divorced": true
+  "divorced": true,
+  "marriage_year": 1990,
+  "divorce_year": 2021
  },
  {
   "a": "後藤田正純",
@@ -1113,7 +1305,9 @@
   "b": "水野真紀",
   "b_birth": "1970-03-28",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2004,
+  "divorce_year": null
  },
  {
   "a": "和由布子",
@@ -1121,8 +1315,10 @@
   "a_gender": "female",
   "b": "五木ひろし",
   "b_birth": "1948-03-14",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1989,
+  "divorce_year": null
  },
  {
   "a": "沢尻エリカ",
@@ -1130,17 +1326,10 @@
   "a_gender": "female",
   "b": "高城剛",
   "b_birth": "1964-08-18",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "押尾学",
-  "a_birth": "1978-05-06",
-  "a_gender": "male",
-  "b": "矢田亜希子",
-  "b_birth": "1978-12-23",
-  "b_gender": "female",
-  "divorced": true
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2009,
+  "divorce_year": 2010
  },
  {
   "a": "高知東生",
@@ -1149,7 +1338,9 @@
   "b": "あいだもも",
   "b_birth": "1970-06-18",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2005,
+  "divorce_year": null
  },
  {
   "a": "高樹沙耶",
@@ -1157,8 +1348,10 @@
   "a_gender": "female",
   "b": "中西圭三",
   "b_birth": "1964-11-11",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1990,
+  "divorce_year": 2000
  },
  {
   "a": "いしだ壱成",
@@ -1166,8 +1359,10 @@
   "a_gender": "male",
   "b": "三宅えみ",
   "b_birth": "1977-12-19",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2003,
+  "divorce_year": 2006
  },
  {
   "a": "山本圭一",
@@ -1176,7 +1371,9 @@
   "b": "西野未姫",
   "b_birth": "1999-04-04",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2023,
+  "divorce_year": null
  },
  {
   "a": "本宮泰風",
@@ -1184,8 +1381,10 @@
   "a_gender": "male",
   "b": "松本明子",
   "b_birth": "1966-04-08",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2015,
+  "divorce_year": null
  },
  {
   "a": "高橋英樹 (俳優)",
@@ -1194,7 +1393,9 @@
   "b": "小林亜紀子",
   "b_birth": "1948-04-09",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1974,
+  "divorce_year": null
  },
  {
   "a": "川口浩 (俳優)",
@@ -1203,16 +1404,20 @@
   "b": "野添ひとみ",
   "b_birth": "1937-02-11",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1960,
+  "divorce_year": 1967
  },
  {
   "a": "高橋昌也 (俳優)",
   "a_birth": "1930-03-16",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "加藤治子",
   "b_birth": "1922-11-24",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1958,
+  "divorce_year": 1973
  },
  {
   "a": "水嶋ヒロ",
@@ -1220,8 +1425,10 @@
   "a_gender": "male",
   "b": "絢香",
   "b_birth": "1987-12-18",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2009,
+  "divorce_year": null
  },
  {
   "a": "ローレンス・オリヴィエ",
@@ -1230,7 +1437,9 @@
   "b": "ジル・エズモンド",
   "b_birth": "1908-01-26",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": null,
+  "divorce_year": 1960
  },
  {
   "a": "丈 (俳優)",
@@ -1239,16 +1448,20 @@
   "b": "白石さおり",
   "b_birth": "1969-12-05",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1999,
+  "divorce_year": null
  },
  {
   "a": "尾上菊五郎 (7代目)",
   "a_birth": "1942-10-02",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "富司純子",
   "b_birth": "1945-12-01",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1972,
+  "divorce_year": null
  },
  {
   "a": "山本圭",
@@ -1256,17 +1469,21 @@
   "a_gender": "male",
   "b": "小川誠子",
   "b_birth": "1951-04-01",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2005,
+  "divorce_year": null
  },
  {
   "a": "小雪 (女優)",
   "a_birth": "1976-12-18",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "松山ケンイチ",
   "b_birth": "1985-03-05",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2025,
+  "divorce_year": null
  },
  {
   "a": "内藤洋子 (女優)",
@@ -1274,8 +1491,10 @@
   "a_gender": "female",
   "b": "喜多嶋修",
   "b_birth": "1949-02-03",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1970,
+  "divorce_year": null
  },
  {
   "a": "りょう (女優)",
@@ -1283,8 +1502,10 @@
   "a_gender": "female",
   "b": "TOSHI-LOW",
   "b_birth": "1974-11-09",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2003,
+  "divorce_year": 2004
  },
  {
   "a": "美村里江",
@@ -1292,8 +1513,10 @@
   "a_gender": "female",
   "b": "金聖響",
   "b_birth": "1970-01-12",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2006,
+  "divorce_year": 2010
  },
  {
   "a": "ジーン・シモンズ (女優)",
@@ -1302,7 +1525,9 @@
   "b": "スチュワート・グレンジャー",
   "b_birth": "1913-05-06",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1950,
+  "divorce_year": 1960
  },
  {
   "a": "小川眞由美",
@@ -1311,7 +1536,9 @@
   "b": "細川俊之",
   "b_birth": "1940-12-15",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1997,
+  "divorce_year": null
  },
  {
   "a": "岡田茉莉子",
@@ -1319,8 +1546,10 @@
   "a_gender": "female",
   "b": "吉田喜重",
   "b_birth": "1933-02-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2022,
+  "divorce_year": null
  },
  {
   "a": "ソフィア・ローレン",
@@ -1328,8 +1557,10 @@
   "a_gender": "female",
   "b": "カルロ・ポンティ",
   "b_birth": "1912-12-11",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1970,
+  "divorce_year": null
  },
  {
   "a": "山口智子",
@@ -1338,7 +1569,9 @@
   "b": "唐沢寿明",
   "b_birth": "1963-06-03",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1995,
+  "divorce_year": null
  },
  {
   "a": "スザンヌ (タレント)",
@@ -1346,26 +1579,32 @@
   "a_gender": "female",
   "b": "斉藤和巳",
   "b_birth": "1977-11-30",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2011,
+  "divorce_year": 2015
  },
  {
   "a": "沙羅 (ものまねタレント)",
   "a_birth": "1983-01-28",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "たむたむ",
   "b_birth": "1985-06-07",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2021,
+  "divorce_year": null
  },
  {
   "a": "淡輪ゆき",
   "a_birth": "1992-10-10",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "浅村栄斗",
   "b_birth": "1990-11-12",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2019,
+  "divorce_year": null
  },
  {
   "a": "寿美花代",
@@ -1374,7 +1613,9 @@
   "b": "高島忠夫",
   "b_birth": "1930-07-27",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1973,
+  "divorce_year": null
  },
  {
   "a": "麻丘めぐみ",
@@ -1382,8 +1623,10 @@
   "a_gender": "female",
   "b": "渡邉光男",
   "b_birth": "1948-09-27",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1977,
+  "divorce_year": 1986
  },
  {
   "a": "五月みどり",
@@ -1391,80 +1634,87 @@
   "a_gender": "female",
   "b": "西川幸男",
   "b_birth": "1925-07-15",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1965,
+  "divorce_year": 1971
  },
  {
   "a": "AKINA (1985年生の歌手)",
   "a_birth": "1985-06-19",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "ビビる大木",
   "b_birth": "1974-09-29",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2013,
+  "divorce_year": 2021
  },
  {
   "a": "越路吹雪",
   "a_birth": "1924-02-18",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "内藤法美",
   "b_birth": "1929-11-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1959,
+  "divorce_year": null
  },
  {
   "a": "TAIGA",
   "a_birth": "1975-11-20",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "近江知永",
   "b_birth": "1982-10-13",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2017,
+  "divorce_year": null
  },
  {
   "a": "粗品 (お笑い芸人)",
   "a_birth": "1993-01-07",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "秋山衣梨佳",
   "b_birth": "1994-11-18",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 2021,
+  "divorce_year": 2023
  },
  {
   "a": "サラマンダーゆみみ",
   "a_birth": "1982-07-06",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "笑福亭茶光",
   "b_birth": "1980-05-29",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2017,
+  "divorce_year": null
  },
  {
   "a": "西川きよし",
   "a_birth": "1946-07-02",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "西川ヘレン",
   "b_birth": "1946-10-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 1967,
+  "divorce_year": null
  },
  {
   "a": "アイドル鳥越",
   "a_birth": "1994-10-28",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "パーマ大佐",
   "b_birth": "1993-08-26",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "松本明子",
-  "a_birth": "1966-04-08",
-  "a_gender": null,
-  "b": "本宮泰風",
-  "b_birth": "1972-02-07",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2023,
+  "divorce_year": null
  },
  {
   "a": "鉄平 (タレント)",
@@ -1472,8 +1722,11 @@
   "a_gender": "male",
   "b": "高田志織",
   "b_birth": "2003-10-22",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "b_gender_inferred": true,
+  "marriage_year": 2022,
+  "divorce_year": null
  },
  {
   "a": "枡田絵理奈",
@@ -1481,26 +1734,10 @@
   "a_gender": "female",
   "b": "堂林翔太",
   "b_birth": "1991-08-17",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "薬丸裕英",
-  "a_birth": "1966-02-19",
-  "a_gender": null,
-  "b": "石川秀美",
-  "b_birth": "1966-07-13",
-  "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "福田萌",
-  "a_birth": "1985-06-05",
-  "a_gender": "female",
-  "b": "中田敦彦",
-  "b_birth": "1982-09-27",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2014,
+  "divorce_year": null
  },
  {
   "a": "岡田美里",
@@ -1508,26 +1745,32 @@
   "a_gender": "male",
   "b": "堺正章",
   "b_birth": "1946-08-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1989,
+  "divorce_year": 2001
  },
  {
   "a": "田中毅",
   "a_birth": "1978-11-02",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "にわみきほ",
   "b_birth": "1989-09-27",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "マービンJr.",
   "a_birth": "1987-04-10",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "松丸ホルモン",
   "b_birth": "1986-05-14",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "山田まりや",
@@ -1536,16 +1779,20 @@
   "b": "草野とおる",
   "b_birth": "1968-01-03",
   "b_gender": "male",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 2008,
+  "divorce_year": 2026
  },
  {
   "a": "矢部浩之",
   "a_birth": "1971-10-23",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "青木裕子 (1983年生)",
   "b_birth": "1983-01-07",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2013,
+  "divorce_year": null
  },
  {
   "a": "西方凌",
@@ -1553,26 +1800,21 @@
   "a_gender": "female",
   "b": "木村祐一",
   "b_birth": "1963-02-09",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "柏原崇",
   "a_birth": "1977-03-16",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "畑野ひろ子",
   "b_birth": "1975-11-23",
   "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "水卜麻美",
-  "a_birth": "1987-04-10",
-  "a_gender": null,
-  "b": "中村倫也 (俳優)",
-  "b_birth": "1986-12-24",
-  "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2026,
+  "divorce_year": null
  },
  {
   "a": "中村雅俊",
@@ -1581,61 +1823,53 @@
   "b": "五十嵐淳子",
   "b_birth": "1952-09-20",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2004,
+  "divorce_year": null
  },
  {
   "a": "妻夫木聡",
   "a_birth": "1980-12-13",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "マイコ (女優)",
   "b_birth": "1985-03-15",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "及川光博",
   "a_birth": "1969-10-24",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "檀れい",
   "b_birth": "1971-08-04",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "檀れい",
-  "a_birth": "1971-08-04",
-  "a_gender": null,
-  "b": "及川光博",
-  "b_birth": "1969-10-24",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 1997,
+  "divorce_year": 2018
  },
  {
   "a": "松たか子",
   "a_birth": "1977-06-10",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "佐橋佳幸",
   "b_birth": "1961-09-07",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2026,
+  "divorce_year": null
  },
  {
   "a": "宮﨑あおい",
   "a_birth": "1985-11-30",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "高岡蒼佑",
   "b_birth": "1982-02-08",
   "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "富司純子",
-  "a_birth": "1945-12-01",
-  "a_gender": "female",
-  "b": "尾上菊五郎 (7代目)",
-  "b_birth": "1942-10-02",
-  "b_gender": null,
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2020,
+  "divorce_year": null
  },
  {
   "a": "岸惠子",
@@ -1643,8 +1877,10 @@
   "a_gender": "female",
   "b": "イヴ・シャンピ",
   "b_birth": "1921-02-09",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 1957,
+  "divorce_year": 1975
  },
  {
   "a": "いしだあゆみ",
@@ -1653,7 +1889,9 @@
   "b": "萩原健一",
   "b_birth": "1950-07-26",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1999,
+  "divorce_year": null
  },
  {
   "a": "堀北真希",
@@ -1661,8 +1899,10 @@
   "a_gender": "female",
   "b": "山本耕史",
   "b_birth": "1976-10-31",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2017,
+  "divorce_year": 2020
  },
  {
   "a": "上野樹里",
@@ -1670,8 +1910,11 @@
   "a_gender": "female",
   "b": "和田唱",
   "b_birth": "1975-12-01",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "b_gender_inferred": true,
+  "marriage_year": 2020,
+  "divorce_year": null
  },
  {
   "a": "山田五十鈴",
@@ -1680,7 +1923,9 @@
   "b": "月田一郎",
   "b_birth": "1909-10-11",
   "b_gender": "male",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1950,
+  "divorce_year": 1954
  },
  {
   "a": "安藤サクラ",
@@ -1688,8 +1933,10 @@
   "a_gender": "female",
   "b": "柄本佑",
   "b_birth": "1986-12-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2013,
+  "divorce_year": null
  },
  {
   "a": "ブレイク・ライヴリー",
@@ -1698,43 +1945,53 @@
   "b": "ライアン・レイノルズ",
   "b_birth": "1976-10-23",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "賀来賢人",
   "a_birth": "1989-07-03",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "榮倉奈々",
   "b_birth": "1988-02-12",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "菅田将暉",
   "a_birth": "1993-02-21",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "小松菜奈",
   "b_birth": "1996-02-16",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2021,
+  "divorce_year": null
  },
  {
   "a": "窪田正孝",
   "a_birth": "1988-08-06",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "水川あさみ",
   "b_birth": "1983-07-24",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2019,
+  "divorce_year": null
  },
  {
   "a": "近藤洋介 (俳優)",
   "a_birth": "1933-08-08",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "山本嘉子",
   "b_birth": "1936-10-16",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "ライアン・レイノルズ",
@@ -1742,17 +1999,10 @@
   "a_gender": "male",
   "b": "スカーレット・ヨハンソン",
   "b_birth": "1984-11-22",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "スカーレット・ヨハンソン",
-  "a_birth": "1984-11-22",
-  "a_gender": null,
-  "b": "ライアン・レイノルズ",
-  "b_birth": "1976-10-23",
-  "b_gender": "male",
-  "divorced": false
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2008,
+  "divorce_year": 2010
  },
  {
   "a": "平良とみ",
@@ -1761,7 +2011,9 @@
   "b": "平良進",
   "b_birth": "1934-12-18",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1950,
+  "divorce_year": null
  },
  {
   "a": "ほしのあき",
@@ -1769,26 +2021,32 @@
   "a_gender": "female",
   "b": "三浦皇成",
   "b_birth": "1989-12-19",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2011,
+  "divorce_year": null
  },
  {
   "a": "速水もこみち",
   "a_birth": "1984-08-10",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "平山あや",
   "b_birth": "1984-01-13",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2019,
+  "divorce_year": null
  },
  {
   "a": "松坂桃李",
   "a_birth": "1988-10-17",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "戸田恵梨香",
   "b_birth": "1988-08-17",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": true,
+  "marriage_year": 2020,
+  "divorce_year": 2021
  },
  {
   "a": "真風涼帆",
@@ -1797,16 +2055,9 @@
   "b": "勝矢",
   "b_birth": "1975-05-08",
   "b_gender": "male",
-  "divorced": false
- },
- {
-  "a": "平山あや",
-  "a_birth": "1984-01-13",
-  "a_gender": "female",
-  "b": "速水もこみち",
-  "b_birth": "1984-08-10",
-  "b_gender": null,
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2024,
+  "divorce_year": null
  },
  {
   "a": "ケネス・ブラナー",
@@ -1815,25 +2066,20 @@
   "b": "エマ・トンプソン",
   "b_birth": "1959-04-15",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1989,
+  "divorce_year": 1995
  },
  {
   "a": "石橋杏奈",
   "a_birth": "1992-07-12",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "松井裕樹",
   "b_birth": "1995-10-30",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "戸田恵梨香",
-  "a_birth": "1988-08-17",
-  "a_gender": null,
-  "b": "松坂桃李",
-  "b_birth": "1988-10-17",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2018,
+  "divorce_year": null
  },
  {
   "a": "二階堂ふみ",
@@ -1841,26 +2087,32 @@
   "a_gender": "male",
   "b": "カズレーザー",
   "b_birth": "1984-07-04",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2025,
+  "divorce_year": null
  },
  {
   "a": "北川景子",
   "a_birth": "1986-08-22",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "DAIGO",
   "b_birth": "1978-04-08",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2016,
+  "divorce_year": null
  },
  {
   "a": "安室奈美恵",
   "a_birth": "1977-09-20",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "SAM (ダンサー)",
   "b_birth": "1962-01-13",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 1997,
+  "divorce_year": 2002
  },
  {
   "a": "仲代達矢",
@@ -1869,25 +2121,31 @@
   "b": "宮崎恭子",
   "b_birth": "1931-05-15",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1958,
+  "divorce_year": null
  },
  {
   "a": "吾妻徳穂 (2代目)",
   "a_birth": "1957-11-07",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "中村鴈治郎 (4代目)",
   "b_birth": "1959-02-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1988,
+  "divorce_year": null
  },
  {
   "a": "緒形直人",
   "a_birth": "1967-09-22",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "仙道敦子",
   "b_birth": "1969-09-28",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1991,
+  "divorce_year": null
  },
  {
   "a": "松田翔太",
@@ -1896,7 +2154,9 @@
   "b": "秋元梢",
   "b_birth": "1987-07-27",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2018,
+  "divorce_year": null
  },
  {
   "a": "高橋洋子 (俳優)",
@@ -1904,35 +2164,43 @@
   "a_gender": "female",
   "b": "三井誠 (ミュージシャン)",
   "b_birth": "1950-10-06",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": null,
+  "divorce_year": null
  },
  {
   "a": "中村勘九郎 (6代目)",
   "a_birth": "1981-10-31",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "前田愛 (女優)",
   "b_birth": "1983-10-04",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2010,
+  "divorce_year": null
  },
  {
   "a": "松田龍平",
   "a_birth": "1983-05-09",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "太田莉菜",
   "b_birth": "1988-01-11",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": null,
+  "divorce_year": 2017
  },
  {
   "a": "原田知世",
   "a_birth": "1967-11-28",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "エドツワキ",
   "b_birth": "1966-06-29",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 2005,
+  "divorce_year": 2013
  },
  {
   "a": "原田美枝子",
@@ -1941,25 +2209,31 @@
   "b": "石橋凌",
   "b_birth": "1956-07-20",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2018,
+  "divorce_year": null
  },
  {
   "a": "上戸彩",
   "a_birth": "1985-09-14",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "EXILE HIRO",
   "b_birth": "1969-06-01",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2012,
+  "divorce_year": null
  },
  {
   "a": "マルシア",
   "a_birth": "1969-02-14",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "大鶴義丹",
   "b_birth": "1968-04-24",
   "b_gender": "female",
-  "divorced": false
+  "divorced": true,
+  "marriage_year": 2000,
+  "divorce_year": 2004
  },
  {
   "a": "R-指定 (ラッパー)",
@@ -1968,61 +2242,64 @@
   "b": "江藤菜摘",
   "b_birth": "1992-06-24",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2022,
+  "divorce_year": null
  },
  {
   "a": "東山紀之",
   "a_birth": "1966-09-30",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "木村佳乃",
   "b_birth": "1976-04-10",
-  "b_gender": null,
-  "divorced": false
- },
- {
-  "a": "夏目三久",
-  "a_birth": "1984-08-06",
-  "a_gender": null,
-  "b": "有吉弘行",
-  "b_birth": "1974-05-31",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "female",
+  "divorced": false,
+  "marriage_year": 2008,
+  "divorce_year": null
  },
  {
   "a": "南沙織",
   "a_birth": "1954-07-02",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "篠山紀信",
   "b_birth": "1940-12-03",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 1976,
+  "divorce_year": null
  },
  {
   "a": "Melody.",
   "a_birth": "1982-02-24",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "MIYAVI",
   "b_birth": "1981-09-14",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2009,
+  "divorce_year": null
  },
  {
   "a": "桐谷美玲",
   "a_birth": "1989-12-16",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "三浦翔平",
   "b_birth": "1988-06-03",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": false,
+  "marriage_year": 2020,
+  "divorce_year": null
  },
  {
   "a": "安達祐実",
   "a_birth": "1981-09-14",
-  "a_gender": null,
+  "a_gender": "female",
   "b": "井戸田潤",
   "b_birth": "1972-12-13",
-  "b_gender": null,
-  "divorced": false
+  "b_gender": "male",
+  "divorced": true,
+  "marriage_year": 2005,
+  "divorce_year": 2008
  },
  {
   "a": "加島ちかえ",
@@ -2031,25 +2308,20 @@
   "b": "城咲仁",
   "b_birth": "1977-09-23",
   "b_gender": "male",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2021,
+  "divorce_year": null
  },
  {
   "a": "濱口優",
   "a_birth": "1972-01-29",
-  "a_gender": null,
+  "a_gender": "male",
   "b": "南明奈",
   "b_birth": "1989-05-15",
   "b_gender": "female",
-  "divorced": false
- },
- {
-  "a": "広川ひかる",
-  "a_birth": "1970-10-06",
-  "a_gender": null,
-  "b": "上島竜兵",
-  "b_birth": "1961-01-20",
-  "b_gender": null,
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 2018,
+  "divorce_year": null
  },
  {
   "a": "南光明",
@@ -2058,6 +2330,8 @@
   "b": "大林梅子",
   "b_birth": "1907-06-24",
   "b_gender": "female",
-  "divorced": false
+  "divorced": false,
+  "marriage_year": 1995,
+  "divorce_year": null
  }
 ]

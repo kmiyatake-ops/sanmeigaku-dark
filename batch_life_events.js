@@ -57,10 +57,15 @@ const avg = a => a.length ? (a.reduce((s, v) => s + v, 0) / a.length).toFixed(1)
 const lifeData = JSON.parse(fs.readFileSync("life_events_dataset.json", "utf-8"));
 const stats = {};
 const rows = [];
+let baseSum = 0, baseN = 0, baseTenchu = 0;
 for (const r of lifeData) {
   const p = computePillars(r.birth_date);
-  if (!p) continue;
+  if (!p || !r.gender) continue;
   const { curve, mean } = computeCurve(p, r.gender);
+  for (let a = 15; a <= 60 && a < curve.length; a++) {
+    baseSum += curve[a].score; baseN++;
+    if (curve[a].isTenchu) baseTenchu++;
+  }
   for (const ev of r.events || []) {
     if (!ev.year) continue;
     const age = ev.year - p.y;
@@ -76,7 +81,9 @@ for (const r of lifeData) {
 }
 fs.writeFileSync("life_events_scores.tsv", "氏名\tイベント\t年\t年齢\tスコア\t天中殺\t生涯平均差\n" + rows.join("\n"), "utf-8");
 
-console.log("=== イベント年の運気スコア（基準: 全期間50.7点） ===");
+const baseScore = baseN ? baseSum / baseN : 50;
+const baseTenchuRate = baseN ? baseTenchu / baseN * 100 : 16.7;
+console.log(`=== イベント年の運気スコア（基準: ${baseScore.toFixed(1)}点 / 天中殺年率${baseTenchuRate.toFixed(1)}%） ===`);
 for (const [t, s] of Object.entries(stats)) {
   console.log(`${TYPE_JP[t]}: n=${s.scores.length}, 平均${avg(s.scores)}点, 生涯平均差${avg(s.rels)}, 天中殺年率${(s.tenchu / s.scores.length * 100).toFixed(1)}%`);
 }
@@ -136,28 +143,41 @@ try {
 } catch (err) { console.log("death skip:", err.message); }
 
 // === 4) 夫婦ペア相性スコア ===
+// 共通結婚年が取れるペアのみ使用（片側年は誤抽出が多く離婚判定が不安定なため）
 try {
   const couples = JSON.parse(fs.readFileSync("couples_dataset.json", "utf-8"));
+  const memberInfo = JSON.parse(fs.readFileSync("member_info.json", "utf-8"));
   const comp = { divorced: [], married: [] };
+  const compAll = { divorced: [], married: [] };
   const cRows = [];
+  let reliable = 0;
   for (const c of couples) {
-    if (!c.a_birth || !c.b_birth || typeof e.calcCompatibility !== "function") continue;
+    if (!c.a_birth || !c.b_birth || !c.a_gender || !c.b_gender || typeof e.calcCompatibility !== "function") continue;
+    const ia = memberInfo[c.a] || {}, ib = memberInfo[c.b] || {};
+    const common = (ia.marriage_years || []).filter(y => (ib.marriage_years || []).includes(y));
+    const isReliable = common.length > 0;
     const [ay, am, ad] = c.a_birth.split("-").map(Number);
     const [by, bm, bd] = c.b_birth.split("-").map(Number);
     try {
       const res = e.calcCompatibility(
-        { name: c.a, birthYear: ay, birthMonth: am, birthDay: ad, gender: c.a_gender || "male" },
-        { name: c.b, birthYear: by, birthMonth: bm, birthDay: bd, gender: c.b_gender || "female" });
+        { name: c.a, birthYear: ay, birthMonth: am, birthDay: ad, gender: c.a_gender },
+        { name: c.b, birthYear: by, birthMonth: bm, birthDay: bd, gender: c.b_gender });
       if (res && res.score == null) continue;
-      (c.divorced ? comp.divorced : comp.married).push(res);
-      cRows.push([c.a, c.b, c.divorced ? "離婚" : "継続", res.score, res.loveScore, res.sexScore, res.marriageScore, res.affairRisk, res.divorceRisk].join("\t"));
+      (c.divorced ? compAll.divorced : compAll.married).push(res);
+      if (isReliable) {
+        reliable++;
+        (c.divorced ? comp.divorced : comp.married).push(res);
+        cRows.push([c.a, c.b, c.divorced ? "離婚" : "継続", c.marriage_year || "", res.score, res.loveScore, res.sexScore, res.marriageScore, res.affairRisk, res.divorceRisk].join("\t"));
+      }
     } catch (_) {}
   }
-  fs.writeFileSync("couples_scores.tsv", "A\tB\t結果\t総合\t恋愛\t性\t結婚\t不倫リスク\t離婚リスク\n" + cRows.join("\n"), "utf-8");
-  console.log(`=== 夫婦相性スコア（離婚n=${comp.divorced.length} / 継続n=${comp.married.length}） ===`);
+  fs.writeFileSync("couples_scores.tsv", "A\tB\t結果\t結婚年\t総合\t恋愛\t性\t結婚\t不倫リスク\t離婚リスク\n" + cRows.join("\n"), "utf-8");
+  console.log(`=== 夫婦相性スコア（信頼ペア: 離婚n=${comp.divorced.length} / 継続n=${comp.married.length}） ===`);
   for (const key of ["score", "loveScore", "sexScore", "marriageScore", "affairRisk", "divorceRisk"]) {
     const dv = comp.divorced.map(r => r[key]).filter(v => v != null);
     const mv = comp.married.map(r => r[key]).filter(v => v != null);
-    console.log(`${key}: 離婚ペア平均${avg(dv)} / 継続ペア平均${avg(mv)} (差${(parseFloat(avg(dv)) - parseFloat(avg(mv))).toFixed(1)})`);
+    const diff = dv.length && mv.length ? (parseFloat(avg(dv)) - parseFloat(avg(mv))).toFixed(1) : "—";
+    console.log(`${key}: 離婚ペア平均${avg(dv)} / 継続ペア平均${avg(mv)} (差${diff})`);
   }
+  console.log(`[参考・全ペア] 離婚n=${compAll.divorced.length} 平均${avg(compAll.divorced.map(r => r.score))} / 継続n=${compAll.married.length} 平均${avg(compAll.married.map(r => r.score))}`);
 } catch (err) { console.log("couples skip:", err.message); }
