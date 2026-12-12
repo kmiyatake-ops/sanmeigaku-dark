@@ -1,21 +1,25 @@
-devserver.py
-devserver2.py
+scripts/dev/devserver.py
 served_app.js
-test-celebrities.html
-test-divorce-check.html
+tools/
 __pycache__/
 *.pyc
 *.log
 
-# 患者データ（個人情報のためコミットしない）
-patients_data.js
-batch_patients.js
-batch_status.js
-patients_*.tsv
+# 患者・メンバーデータ（個人情報のためコミットしない）
+data/patients_data.js
+data/patients46_data.js
+data/members46.json
+data/members46_fortune.json
+data/patients_*.tsv
+docs/メンバー鑑定46期.md
+scripts/batch/batch_patients.js
+scripts/batch/batch_status.js
+scripts/batch/batch46*.js
+scripts/batch/calc_members46.js
 
 # 収集途中成果物
-misfortune_progress.json
-misfortune_events.tsv
+data/misfortune_progress.json
+data/misfortune_events.tsv
 *.bak
 *.bak2
 nul

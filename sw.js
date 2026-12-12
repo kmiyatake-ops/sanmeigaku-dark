@@ -1,8 +1,9 @@
-const CACHE_NAME = "uranai-m-v20261208a";
+const CACHE_NAME = "uranai-m-v20261212a";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
+  "./deep-dive-data.js",
   "./kanji-data.js",
   "./sanmeigaku-data.js",
   "./sanmeigaku-analysis.js",

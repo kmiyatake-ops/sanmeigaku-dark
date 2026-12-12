@@ -1001,6 +1001,37 @@ function render(event) {
         </tbody>
       </table>
     </div>
+    ${(() => {
+      const dk = typeof DEEP_KANSHI !== "undefined" ? DEEP_KANSHI[day.index] : null;
+      if (!dk) return '';
+      const pillarLabels = ["年柱（本質・晩年）", "月柱（社会・中年期）", "日柱（家庭・私生活）"];
+      const dayKan = `${day.stem}${day.branch}`;
+      const isIjou = DEEP_IJOU.includes(dayKan);
+      const isJunIjou = DEEP_JUN_IJOU.includes(dayKan);
+      const missGogyo = Object.keys(counts).filter(k => counts[k] === 0);
+      return `<div class="result-card expert-only">
+        <h3>深掘り鑑定（干支・従星の設計図）</h3>
+        <p class="note mb-10">星の「欠点」はすべて役割の説明 — 干支がその弱点を補うよう計算されている、という視点で読み解きます。</p>
+        <div class="info-box is-steel">
+          <p class="info-text"><b>日干支プロファイル：${dk.title}</b></p>
+          <ul class="deep-list mt-6">
+            ${dk.points.map(p => `<li>${p}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="info-box is-steel mt-14">
+          <p class="info-text"><b>十二大従星の深層（あなたのエネルギーの質）</b></p>
+          <ul class="deep-list mt-6">
+            ${energy.map((e2, i) => `<li><b>${pillarLabels[i]}＝${e2.name}</b>：${DEEP_ENERGY[e2.name] || ""}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="info-box is-steel mt-14">
+          <p class="info-text"><b>${tenchusatsu}天中殺グループ</b>：${DEEP_TENCHU[tenchusatsu] || ""}</p>
+          ${isIjou ? `<p class="info-text mt-6"><b>異常干支</b>：${DEEP_IJOU_NOTE}</p>` : ""}
+          ${isJunIjou ? `<p class="info-text mt-6"><b>準異常干支</b>：${DEEP_JUN_IJOU_NOTE}</p>` : ""}
+          ${missGogyo.length ? `<p class="info-text mt-6"><b>五行欠損（${missGogyo.join("・")}）</b>：${missGogyo.map(k => DEEP_GOGYO_MISS[k]).join("。")}。ない五行は弱点でなく、別の星が輝くための設計です。</p>` : ""}
+        </div>
+      </div>`;
+    })()}
     <div class="result-card expert-only">
       <h3>特殊な干支（感性が鋭いタイプ）</h3>
       ${(() => {

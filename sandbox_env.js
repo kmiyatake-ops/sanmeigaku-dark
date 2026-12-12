@@ -14,7 +14,7 @@ const path = require("path");
 const vm = require("vm");
 
 const APP_FILES = [
-  "sanmeigaku-data.js", "sanmeigaku-analysis.js", "fortune-analysis.js",
+  "deep-dive-data.js", "sanmeigaku-data.js", "sanmeigaku-analysis.js", "fortune-analysis.js",
   "fortune-extra.js", "fortune-texts.js", "compat.js", "app.js",
 ];
 const ALL_FILES = ["kanji-data.js", ...APP_FILES];
